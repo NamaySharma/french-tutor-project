@@ -15,12 +15,18 @@ import unicodedata
 from datetime import date
 from pathlib import Path
 
+from mcp.server.mcpserver.exceptions import ToolError
+
 DATA_ENV = "FRENCH_TUTOR_DATA"
 SKILLS = ("listening", "reading", "writing", "speaking")
 
 
-class TutorError(Exception):
-    """An error with a message that says what went wrong and what to do next."""
+class TutorError(ToolError):
+    """An error with a message that says what went wrong and what to do next.
+
+    It subclasses the MCP library's ToolError on purpose: the library then sends our message to
+    Claude as the reason for the refusal. Any other exception would be replaced by a generic
+    "Error executing tool" message, and the reason would be lost."""
 
 
 def data_dir() -> Path:

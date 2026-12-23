@@ -212,10 +212,10 @@ def update_topic(topic_id: str, event: str, evidence: str) -> dict:
     """Record that I was taught a topic, or that I used it correctly.
 
     event is 'taught' or 'correct_use'.
-    Use 'taught' after explaining a topic. The topic moves to learning, with its count unchanged.
-    Use 'correct_use' when I used the topic correctly without help, or got it right in the level test.
+    Use: 'taught' right after explaining a topic. The topic moves to learning, with its count unchanged.
+    Use: 'correct_use' when I used the topic correctly without help, or got it right in the level test.
     The evidence is what I said or did. It is required for correct_use.
-    Don't use if I was prompted, corrected or copied.
+    Don't use: if I was prompted, corrected or copied.
     You can't set 'mastered'. The server sets it when the rule is met: 4 correct uses in a row, on 2 different days.
     The same evidence can't be counted twice for one topic on one day.
     Returns: the new count and status, and what the topic still needs.
