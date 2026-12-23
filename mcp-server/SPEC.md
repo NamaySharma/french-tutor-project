@@ -29,7 +29,7 @@ The "use" and "don't use" lines must be in each tool's description, because that
 
 **`get_progress(level, unit?)`**
 - Use: to choose what to teach next. Don't use: to judge my level (`get_level`)
-- Returns: topics per status for each unit and each skill, % mastered, and the next topic to teach. With a unit: the list of its topics
+- Returns: for the level, % mastered and the next topic to teach. For each unit, how many topics are `not started`, `learning` and `mastered`. For each skill, the same three counts across the whole level, not per unit. With a unit: the list of its topics
 - Next topic = the first `not started` topic, in syllabus order
 
 **`get_review_items(count = 10, max 20)`**
@@ -168,6 +168,10 @@ Use a temporary copy of `sample-data/`, a fake learner.
 15. An unknown topic: an error that says what to do
 16. No data folder set: the server doesn't start and explains why
 
+**Progress**
+
+17. In `get_progress`, the three counts of each unit add up to its number of topics, and a topic that trains several skills is counted once in its unit
+
 **By hand, in Claude Desktop (me):** does Claude pick the right tool, and leave them alone when it should? First check the pairs `get_level` / `get_progress` and `get_review_items` / `get_mistakes`.
 
 ## 9. What the server can't protect against
@@ -180,6 +184,6 @@ Both are tested in Part 6.
 Schedule and cadence, lessons, level test questions, class notes, phone access.
 
 ## 11. Done when
-- Tests 1 to 16 pass
+- Tests 1 to 17 pass
 - I added the server to Claude Desktop myself
 - I can explain why each tool exists

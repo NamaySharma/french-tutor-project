@@ -59,6 +59,24 @@ def test_get_progress_one_unit_lists_its_topics(learner):
                      "status": "learning", "count": 2}
 
 
+# Test 17: the three counts of each unit add up to its number of topics,
+# and a topic that trains several skills is counted once in its unit
+def test_17_unit_counts_add_up_to_its_topics_and_multi_skill_topics_count_once(learner):
+    from tutor_server.syllabus import load_syllabus
+
+    syllabus = load_syllabus()
+    result = lookups.get_progress("A1")
+    for number in range(1, 8):
+        name = f"A1 Unit {number}"
+        unit = result["units"][name]
+        real_topics = [t for t in syllabus.topics if t.level == "A1" and t.unit == number]
+        assert unit["topics"] == len(real_topics), name
+        total = unit["not started"] + unit["learning"] + unit["mastered"]
+        assert total == len(real_topics), name
+    # A1-1.1 trains listening and speaking, but is one topic: unit 1 has 7 topics, not 14
+    assert result["units"]["A1 Unit 1"]["topics"] == 7
+
+
 def test_get_progress_bad_level_and_bad_unit_say_what_to_do(learner):
     with pytest.raises(TutorError) as info:
         lookups.get_progress("B2")
