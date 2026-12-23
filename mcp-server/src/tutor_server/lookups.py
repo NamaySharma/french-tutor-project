@@ -71,9 +71,10 @@ def get_progress(level: str, unit: int | None = None) -> dict:
 
     Use: to choose what to teach next. Also the list of topics in one unit, if unit is given.
     Don't use: to judge my level. Use get_level for that.
-    Returns: without unit, per unit and per skill the number of topics not started, learning and mastered,
-    plus the % mastered and the next topic (the first not-started topic in syllabus order).
-    With unit: each topic in that unit with its status and count.
+    Returns: for the level, % mastered and the next topic to teach (the first not-started topic in syllabus order).
+    For each unit, how many topics are not started, learning and mastered.
+    For each skill, the same three counts across the whole level, not per unit.
+    With unit: the list of its topics, each with its status and count.
     """
     syllabus = load_syllabus()
     code = _check_level(level)
@@ -90,23 +91,29 @@ def get_progress(level: str, unit: int | None = None) -> dict:
     )
 
     if unit is None:
+        # Each topic is counted once in its unit, even if it trains several skills.
         units = {}
         for number in range(1, _units_in(code) + 1):
             unit_topics = [t for t in topics if t.unit == number]
-            by_skill = {}
-            for code_letter, skill_name in SKILL_CODES.items():
-                counts = {status: 0 for status in STATUSES}
-                for topic in unit_topics:
-                    if code_letter in topic.skills:
-                        counts[_progress_entry(progress, topic.id)["status"]] += 1
-                total = sum(counts.values())
-                counts["mastered_pct"] = round(100 * counts["mastered"] / total) if total else 0
-                by_skill[skill_name] = counts
+            counts = {status: 0 for status in STATUSES}
+            for topic in unit_topics:
+                counts[_progress_entry(progress, topic.id)["status"]] += 1
             units[f"{code} Unit {number}"] = {
                 "name": syllabus.unit_names[(code, number)],
                 "topics": len(unit_topics),
-                "by_skill": by_skill,
+                **counts,
             }
+        # Per skill, counted across the whole level. A topic can train several skills,
+        # so these numbers must not be added up across skills or across units.
+        skills = {}
+        for code_letter, skill_name in SKILL_CODES.items():
+            counts = {status: 0 for status in STATUSES}
+            for topic in topics:
+                if code_letter in topic.skills:
+                    counts[_progress_entry(progress, topic.id)["status"]] += 1
+            total = sum(counts.values())
+            counts["mastered_pct"] = round(100 * counts["mastered"] / total) if total else 0
+            skills[skill_name] = counts
         mastered = sum(1 for t in topics if _progress_entry(progress, t.id)["status"] == "mastered")
         return {
             "level": code,
@@ -115,6 +122,7 @@ def get_progress(level: str, unit: int | None = None) -> dict:
             "mastered_pct": round(100 * mastered / len(topics)),
             "next_topic": next_text,
             "units": units,
+            "skills": skills,
         }
 
     if not isinstance(unit, int) or not 1 <= unit <= _units_in(code):

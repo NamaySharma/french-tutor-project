@@ -46,8 +46,11 @@ def test_get_progress_summary_and_next_topic(learner):
     assert len(result["units"]) == 7
     unit1 = result["units"]["A1 Unit 1"]
     assert unit1["name"] == "First contact"
-    # Only A1-1.1 (skills L S) is learning and has listening. A1-1.2 is S W, so it doesn't count here
-    assert unit1["by_skill"]["listening"]["learning"] == 1
+    # Unit 1: A1-1.1 and A1-1.2 are learning, A1-1.4 is mastered
+    assert unit1["learning"] == 2
+    assert unit1["mastered"] == 1
+    # Per skill, across the whole level: only A1-1.1 is learning and has listening (A1-1.2 is S W)
+    assert result["skills"]["listening"]["learning"] == 1
 
 
 def test_get_progress_one_unit_lists_its_topics(learner):
