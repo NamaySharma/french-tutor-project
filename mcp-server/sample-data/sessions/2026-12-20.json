@@ -1,0 +1,8 @@
+[
+  {
+    "duration_minutes": 28,
+    "completed": ["review", "A1-1.1"],
+    "skipped": ["conversation"],
+    "notes": "Short on time"
+  }
+]

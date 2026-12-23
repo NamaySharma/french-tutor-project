@@ -35,7 +35,7 @@ french-tutor-project/
 ```
 Added later, only when needed: `tutor/` (Part 3), `evals/` (Part 6).
 
-My real learning data is in `french-tutor-data/`, a separate folder on my computer, outside this project. You don't have access to it and don't need it. Use `mcp-server/sample-data/`.
+My real learning data is in `french-tutor-data/`, a separate folder on my computer, outside this project. Never open, read or change it, even if you can. Use `mcp-server/sample-data/`.
 
 ## Folder rules
 - One folder, one job. If a new file doesn't clearly fit, ask me

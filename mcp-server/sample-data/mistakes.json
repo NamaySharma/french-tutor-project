@@ -1,0 +1,24 @@
+[
+  {
+    "id": "m001",
+    "topic_id": "A1-7.5",
+    "phrase": "J'ai allé au cinéma",
+    "correction": "Je suis allé au cinéma",
+    "reason": "aller uses être",
+    "times": 2,
+    "dates": ["2026-12-16", "2026-12-20"],
+    "next_review": "2026-12-21",
+    "review_step": 0
+  },
+  {
+    "id": "m002",
+    "topic_id": "A1-1.4",
+    "phrase": "Je suis un chien",
+    "correction": "J'ai un chien",
+    "reason": "avoir vs être",
+    "times": 1,
+    "dates": ["2026-12-17"],
+    "next_review": "2027-01-02",
+    "review_step": 2
+  }
+]

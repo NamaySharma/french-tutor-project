@@ -1,0 +1,38 @@
+{
+  "listening": {
+    "cefr": null,
+    "score": null,
+    "tested": null,
+    "evidence": null,
+    "history": []
+  },
+  "reading": {
+    "cefr": "A1",
+    "score": 16,
+    "tested": "2026-12-15",
+    "evidence": "Level test: 16/25, read a notice and a short email",
+    "history": [
+      {
+        "date": "2026-12-15",
+        "cefr": "A1",
+        "score": 16,
+        "evidence": "Level test: 16/25, read a notice and a short email",
+        "passed": true
+      }
+    ]
+  },
+  "writing": {
+    "cefr": null,
+    "score": null,
+    "tested": null,
+    "evidence": null,
+    "history": []
+  },
+  "speaking": {
+    "cefr": null,
+    "score": null,
+    "tested": null,
+    "evidence": null,
+    "history": []
+  }
+}

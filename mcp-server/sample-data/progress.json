@@ -1,0 +1,28 @@
+{
+  "A1-1.1": {
+    "status": "learning",
+    "count": 2,
+    "uses": [
+      {"date": "2026-12-18", "evidence": "Bonjour, vous allez bien ?"},
+      {"date": "2026-12-19", "evidence": "Bonjour Marie, ça va ?"}
+    ],
+    "mastered_on": null
+  },
+  "A1-1.2": {
+    "status": "learning",
+    "count": 0,
+    "uses": [],
+    "mastered_on": null
+  },
+  "A1-1.4": {
+    "status": "mastered",
+    "count": 4,
+    "uses": [
+      {"date": "2026-12-10", "evidence": "Je suis indien"},
+      {"date": "2026-12-11", "evidence": "J'ai un chien"},
+      {"date": "2026-12-12", "evidence": "Je suis étudiant"},
+      {"date": "2026-12-14", "evidence": "Nous avons un appartement"}
+    ],
+    "mastered_on": "2026-12-14"
+  }
+}
