@@ -1,0 +1,26 @@
+{
+  "planner": "workflow",
+  "model": "mistral-small-4-0-26-03",
+  "request_id": 4,
+  "request_kind": "normal",
+  "request": "I didn't understaand how to write etre conjugation",
+  "minutes_available": 30,
+  "ran_at": "2026-12-24T18:56:23",
+  "seconds": 3.44,
+  "lookups": [],
+  "refused_calls": [],
+  "model_turns": 0,
+  "format_retried": false,
+  "plan": null,
+  "raw_reply": "",
+  "usage": null,
+  "checks": {
+    "notebook_unchanged": true
+  },
+  "failures": [
+    {
+      "kind": "model_error",
+      "text": "Mistral returned HTTP 400: {\"object\":\"error\",\"message\":\"Invalid model: mistral-small-4-0-26-03\",\"type\":\"invalid_model\",\"param\":null,\"code\":\"1500\",\"raw_status_code\":400}"
+    }
+  ]
+}

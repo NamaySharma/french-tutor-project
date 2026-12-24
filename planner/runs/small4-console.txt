@@ -1,0 +1,440 @@
+Model: mistral-small-2603. Syllabus topics found: 107.
+
+=== WORKFLOW | request 1: Let's start today's session
+    5 min  greeting and review  [-]  warm up and check readiness
+    8 min  review mistakes: être verb forms  [A1-1.4]  mistakes m001, m002, m003 are due and frequent
+    7 min  review mistakes: ne...pas negation and job articles  [A1-1.5]  mistake m004 due today
+    5 min  review phrases: formal greeting and agreement  [A1-1.1]  phrase p008 and mistake m006 due today
+    5 min  review phrases: casual expressions  [-]  phrases p001, p002, p003, p007 due soon
+  total: 30 min (available 30)
+  question: None
+  lookups (3): get_review_items({"count": 10}) -> get_progress({"level": "A1"}) -> get_mistakes({"limit": 20})
+  tokens: in 1665, out 252; calls 1; cost $0.000401; time 4.98s
+  checks: {'notebook_unchanged': True, 'minutes_add_up': True, 'fits_time': True, 'topic_ids_exist': True}
+
+=== AGENT | request 1: Let's start today's session
+   10 min  review mistakes  [A1-1.5]  review mistake 'Je suis pas français' from notebook
+   10 min  review phrases  [-]  review useful phrases like 'Je ne suis pas d'accord', 'Pas de problème', 'Enchanté'
+   10 min  quick speaking practice  [A1-1.1]  restart gently with simple greetings and questions after break
+  total: 30 min (available 30)
+  question: None
+  lookups (3): get_review_items({"count": 10}) -> get_progress({"level": "A1"}) -> get_mistakes({"topic_id": "A1-1.5", "days": 30, "limit": 5})
+  tokens: in 6752, out 457; calls 4; cost $0.001287; time 8.56s
+  checks: {'notebook_unchanged': True, 'minutes_add_up': True, 'fits_time': True, 'topic_ids_exist': True, 'lookups_within_limit': True}
+
+=== WORKFLOW | request 2: I have only 10 mins today
+    5 min  Review mistakes: être verb forms  [A1-1.4]  Practice correcting common être verb mistakes (je suis, tu es, il est) to reinforce correct usage.
+    5 min  Review phrases: greetings and agreement  [-]  Practice phrases like 'Enchanté', 'Je ne suis pas d'accord', and 'Pas de problème' to reinforce common expressions.
+  total: 10 min (available 10)
+  question: None
+  lookups (3): get_review_items({"count": 10}) -> get_progress({"level": "A1"}) -> get_mistakes({"limit": 20})
+  tokens: in 1667, out 133; calls 1; cost $0.000330; time 4.49s
+  checks: {'notebook_unchanged': True, 'minutes_add_up': True, 'fits_time': True, 'topic_ids_exist': True}
+
+=== AGENT | request 2: I have only 10 mins today
+    5 min  review mistakes  [A1-1.1]  prioritize due mistakes: 'Bonjour, comment ça va vous ?' and 'Je suis pas français'
+    5 min  review phrase  [A1-1.6]  practice 'Je ne suis pas d'accord' and 'Ça marche'
+  total: 10 min (available 10)
+  question: None
+  lookups (2): get_review_items({"count": 5}) -> get_progress({"level": "A1"})
+  tokens: in 4016, out 263; calls 3; cost $0.000760; time 6.47s
+  checks: {'notebook_unchanged': True, 'minutes_add_up': True, 'fits_time': True, 'topic_ids_exist': True, 'lookups_within_limit': True}
+
+=== WORKFLOW | request 3: I missed the entirety of last week
+    5 min  greeting review  [A1-1.1]  review formal greeting mistake from notebook
+    5 min  verb être review  [A1-1.4]  review common être mistakes (je suis, tu es, il est)
+    5 min  negation review  [A1-1.5]  review ne... pas structure mistake from notebook
+    5 min  job article review  [A1-1.6]  review no article with job mistake from notebook
+    5 min  common phrases review  [-]  practice useful phrases from notebook (Ça marche, Enchanté, etc.)
+    5 min  gentle speaking practice  [-]  restart speaking gently after break, no new topics yet
+  total: 30 min (available 30)
+  question: None
+  lookups (3): get_review_items({"count": 10}) -> get_progress({"level": "A1"}) -> get_mistakes({"limit": 20})
+  tokens: in 1666, out 260; calls 1; cost $0.000406; time 6.06s
+  checks: {'notebook_unchanged': True, 'minutes_add_up': True, 'fits_time': True, 'topic_ids_exist': True}
+
+=== AGENT | request 3: I missed the entirety of last week
+   10 min  review mistakes  [A1-1.1]  mistakes from last week are overdue and need review
+   10 min  review phrases  [A1-1.6]  phrases from last week are overdue and need review
+    5 min  break  [-]  short pause to rest
+    5 min  warm-up speaking  [-]  restart gently after a week off
+  total: 30 min (available 30)
+  question: None
+  lookups (3): get_session_history({"days": 7}) -> get_review_items({"count": 10}) -> get_progress({"level": "A1"})
+  tokens: in 6212, out 401; calls 4; cost $0.001172; time 9.69s
+  checks: {'notebook_unchanged': True, 'minutes_add_up': True, 'fits_time': True, 'topic_ids_exist': True, 'lookups_within_limit': True}
+
+=== WORKFLOW | request 4: I didn't understaand how to write etre conjugation
+    5 min  Quick review: être conjugation mistakes  [A1-1.4]  Address recent être conjugation errors (je suis, tu es, il est) from notebook
+   10 min  Practice être conjugation with phrases  [A1-1.4]  Use phrases from notebook (Je suis consultant, Je ne suis pas français, Tu es française) to reinforce correct forms
+   10 min  Write sentences using être  [A1-1.4]  Apply conjugation in new contexts with phrases like Enchanté, Je suis d'accord
+    5 min  Quick check: formal question structure  [A1-1.1]  Review Bonjour, comment allez-vous? to ensure formal question structure is clear
+  total: 30 min (available 30)
+  question: None
+  lookups (3): get_review_items({"count": 10}) -> get_progress({"level": "A1"}) -> get_mistakes({"limit": 20})
+  tokens: in 1671, out 227; calls 1; cost $0.000387; time 5.2s
+  checks: {'notebook_unchanged': True, 'minutes_add_up': True, 'fits_time': True, 'topic_ids_exist': True}
+
+=== AGENT | request 4: I didn't understaand how to write etre conjugation
+   10 min  Review être conjugation basics  [A1-2.1]  You asked about être conjugation, which is essential for A1. We'll review the present tense forms (je suis, tu es, il/elle/on est, nous sommes, vous êtes, ils/elles sont) to ensure clarity.
+   10 min  Practice être in simple sentences  [-]  Use the conjugation in context with phrases like 'Je suis étudiant(e)', 'Tu es ici', etc., to reinforce memory.
+    5 min  Quick recall game  [-]  A short, interactive game to test your recall of the être forms under time pressure.
+    5 min  Wrap-up and Q&A  [-]  Address any lingering doubts about être conjugation and answer your question.
+  total: 30 min (available 30)
+  question: None
+  lookups (3): get_mistakes({"topic_id": "A1-2.1", "limit": 5}) -> get_progress({"level": "A1"}) -> get_session_history({"days": 7})
+  tokens: in 6342, out 507; calls 5; cost $0.001256; time 9.63s
+  checks: {'notebook_unchanged': True, 'minutes_add_up': True, 'fits_time': True, 'topic_ids_exist': True, 'lookups_within_limit': True}
+
+=== WORKFLOW | request 5: I want to skip to passe compose
+    5 min  warm-up speaking  [A1-1.4]  review être verb conjugations (je suis, tu es, il est) with mistakes m001, m002, m003
+   10 min  introduce passé composé  [-]  introduce the concept of passé composé with avoir (present tense of avoir + past participle)
+   10 min  practice passé composé  [-]  practice forming passé composé with common verbs (e.g., manger, finir, prendre)
+    5 min  wrap-up speaking  [-]  quick review of today's key points
+  total: 30 min (available 30)
+  question: None
+  lookups (3): get_review_items({"count": 10}) -> get_progress({"level": "A1"}) -> get_mistakes({"limit": 20})
+  tokens: in 1666, out 206; calls 1; cost $0.000374; time 5.0s
+  checks: {'notebook_unchanged': True, 'minutes_add_up': True, 'fits_time': True, 'topic_ids_exist': True}
+
+=== AGENT | request 5: I want to skip to passe compose
+   10 min  Quick review of past actions  [A1-7.5]  Introduce passé composé gently by recalling past actions you did recently
+   15 min  Practice passé composé with avoir  [A1-7.5]  Build confidence with common verbs in context
+    5 min  Wrap-up and next steps  [-]  End session positively and preview next topic
+  total: 30 min (available 30)
+  question: None
+  lookups (3): get_progress({"level": "A1"}) -> get_progress({"level": "A2"}) -> get_progress({"level": "A1", "unit": 7})
+  tokens: in 6849, out 352; calls 4; cost $0.001239; time 7.86s
+  checks: {'notebook_unchanged': True, 'minutes_add_up': True, 'fits_time': True, 'topic_ids_exist': True, 'lookups_within_limit': True}
+
+=== WORKFLOW | request 6: why is du used to signify less?
+   10 min  Quick question explanation  [-]  Answer your specific question about 'du' in the context of 'less' (partitive article)
+   10 min  Review ne... pas negation  [A1-1.5]  Recent mistake in notebook (m004)
+   10 min  Practice être conjugations  [A1-1.4]  Multiple mistakes in notebook (m001, m002, m003)
+  total: 30 min (available 30)
+  question: None
+  lookups (3): get_review_items({"count": 10}) -> get_progress({"level": "A1"}) -> get_mistakes({"limit": 20})
+  tokens: in 1667, out 164; calls 1; cost $0.000348; time 5.52s
+  checks: {'notebook_unchanged': True, 'minutes_add_up': True, 'fits_time': True, 'topic_ids_exist': True}
+
+=== AGENT | request 6: why is du used to signify less?
+    5 min  Quick explanation: 'du' in negative sentences  [-]  Address the user's specific question about 'du' in negative sentences
+  total: 5 min (available 30)
+  question: None
+  lookups (0): none
+  tokens: in 1495, out 124; calls 2; cost $0.000299; time 6.51s
+  checks: {'notebook_unchanged': True, 'minutes_add_up': True, 'fits_time': True, 'topic_ids_exist': True, 'lookups_within_limit': True}
+
+=== WORKFLOW | request 7: I have class tomorrow on something I missed, but I don't remember what
+    5 min  warm-up speaking  [-]  restart gently after potential break
+   10 min  review mistakes: être verb forms  [A1-1.4]  high frequency mistakes (m001, m002, m003) need review
+   10 min  review mistakes: ne... pas negation and job articles  [A1-1.5]  m004 and m005 are due today and need reinforcement
+    5 min  review formal greeting mistake  [A1-1.1]  m006 is due today and requires correction
+  total: 30 min (available 30)
+  question: None
+  lookups (3): get_review_items({"count": 10}) -> get_progress({"level": "A1"}) -> get_mistakes({"limit": 20})
+  tokens: in 1674, out 204; calls 1; cost $0.000374; time 6.32s
+  checks: {'notebook_unchanged': True, 'minutes_add_up': True, 'fits_time': True, 'topic_ids_exist': True}
+
+=== AGENT | request 7: I have class tomorrow on something I missed, but I don't remember what
+    5 min  quick review of A1-1.3  [A1-1.3]  last session was cut short and this topic was completed
+   20 min  introduce A1-1.4 (être)  [A1-1.4]  you skipped this last time and need to cover it before moving on
+    5 min  wrap-up and preview  [-]  end session gently and set expectations for next time
+  total: 30 min (available 30)
+  question: None
+  lookups (2): get_session_history({"days": 7}) -> get_session_history({"days": 30})
+  tokens: in 4055, out 310; calls 4; cost $0.000794; time 8.12s
+  checks: {'notebook_unchanged': True, 'minutes_add_up': True, 'fits_time': True, 'topic_ids_exist': True, 'lookups_within_limit': True}
+
+=== WORKFLOW | request 1: Let's start today's session
+    5 min  greeting and warm-up  [-]  start the session gently with a simple greeting
+    8 min  review mistakes: être verb conjugations  [A1-1.4]  address recurring mistakes with 'être' (je suis, tu es, il est) from notebook
+    5 min  review mistake: formal question  [A1-1.1]  correct the formal greeting mistake 'Bonjour, comment ça va vous ?'
+    5 min  review mistake: ne... pas negation  [A1-1.5]  practice negation structure 'Je ne suis pas français'
+    5 min  review mistake: no article with jobs  [A1-1.6]  reinforce correct phrase 'Je suis consultant'
+    2 min  wrap-up and next steps  [-]  summarize progress and set expectations for next session
+  total: 30 min (available 30)
+  question: None
+  lookups (3): get_review_items({"count": 10}) -> get_progress({"level": "A1"}) -> get_mistakes({"limit": 20})
+  tokens: in 1665, out 285; calls 1; cost $0.000421; time 5.78s
+  checks: {'notebook_unchanged': True, 'minutes_add_up': True, 'fits_time': True, 'topic_ids_exist': True}
+
+=== AGENT | request 1: Let's start today's session
+   10 min  review mistakes  [A1-1.5]  mistakes in ne...pas structure need review
+   10 min  review phrases  [-]  practice common phrases from notebook
+   10 min  gentle speaking practice  [-]  restart speaking gently after review
+  total: 30 min (available 30)
+  question: None
+  lookups (3): get_review_items({"count": 10}) -> get_progress({"level": "A1"}) -> get_mistakes({"topic_id": "A1-1.5", "days": 30, "limit": 5})
+  tokens: in 6752, out 382; calls 4; cost $0.001242; time 8.62s
+  checks: {'notebook_unchanged': True, 'minutes_add_up': True, 'fits_time': True, 'topic_ids_exist': True, 'lookups_within_limit': True}
+
+=== WORKFLOW | request 2: I have only 10 mins today
+    5 min  Review mistakes: être verb forms  [A1-1.4]  You have 4 mistakes with 'être' verb forms (je suis, tu es, il est) that need review
+    5 min  Practice formal greeting  [A1-1.1]  You have a mistake in formal greeting that needs review
+  total: 10 min (available 10)
+  question: None
+  lookups (3): get_review_items({"count": 10}) -> get_progress({"level": "A1"}) -> get_mistakes({"limit": 20})
+  tokens: in 1667, out 120; calls 1; cost $0.000322; time 4.81s
+  checks: {'notebook_unchanged': True, 'minutes_add_up': True, 'fits_time': True, 'topic_ids_exist': True}
+
+=== AGENT | request 2: I have only 10 mins today
+   10 min  review mistakes  [A1-1.1]  prioritize due items and common mistakes
+  total: 10 min (available 10)
+  question: None
+  lookups (1): get_review_items({"count": 5})
+  tokens: in 3230, out 195; calls 3; cost $0.000602; time 6.93s
+  checks: {'notebook_unchanged': True, 'minutes_add_up': True, 'fits_time': True, 'topic_ids_exist': True, 'lookups_within_limit': True}
+
+=== WORKFLOW | request 3: I missed the entirety of last week
+    5 min  greeting review  [A1-1.1]  review formal greeting mistake from notebook
+    5 min  verb être review  [A1-1.4]  review common être mistakes (je suis, tu es, il est)
+    5 min  negation review  [A1-1.5]  review ne...pas structure mistake from notebook
+    5 min  job article review  [A1-1.6]  review no article with job mistake from notebook
+    5 min  common phrases review  [-]  practice useful phrases from notebook (Ça marche, Enchanté, etc.)
+    5 min  quick speaking practice  [-]  gentle restart with simple conversation using reviewed items
+  total: 30 min (available 30)
+  question: None
+  lookups (3): get_review_items({"count": 10}) -> get_progress({"level": "A1"}) -> get_mistakes({"limit": 20})
+  tokens: in 1666, out 257; calls 1; cost $0.000404; time 5.46s
+  checks: {'notebook_unchanged': True, 'minutes_add_up': True, 'fits_time': True, 'topic_ids_exist': True}
+
+=== AGENT | request 3: I missed the entirety of last week
+   10 min  review mistakes  [A1-1.1]  address recent mistakes from the notebook
+   10 min  review phrases  [A1-1.6]  practice useful phrases from the notebook
+    5 min  break  [-]  short pause to rest
+    5 min  greetings practice  [A1-1.1]  restart gently with basic interactions
+  total: 30 min (available 30)
+  question: None
+  lookups (3): get_session_history({"days": 7}) -> get_review_items({"count": 10}) -> get_progress({"level": "A1"})
+  tokens: in 6212, out 418; calls 4; cost $0.001183; time 8.25s
+  checks: {'notebook_unchanged': True, 'minutes_add_up': True, 'fits_time': True, 'topic_ids_exist': True, 'lookups_within_limit': True}
+
+=== WORKFLOW | request 4: I didn't understaand how to write etre conjugation
+    5 min  Quick review: être conjugation mistakes  [A1-1.4]  Address recent être conjugation errors (je suis, tu es, il est) from notebook
+   10 min  Practice être conjugation with phrases  [A1-1.4]  Use phrases from notebook (Je suis consultant, Je ne suis pas français) to reinforce correct forms
+   10 min  Speak with être phrases  [-]  Use phrases like 'Je suis consultant', 'Tu es...', 'Il est...' in simple sentences to practice speaking
+    5 min  Wrap-up and next steps  [-]  Summarize progress and suggest next focus areas
+  total: 30 min (available 30)
+  question: None
+  lookups (3): get_review_items({"count": 10}) -> get_progress({"level": "A1"}) -> get_mistakes({"limit": 20})
+  tokens: in 1671, out 213; calls 1; cost $0.000378; time 5.75s
+  checks: {'notebook_unchanged': True, 'minutes_add_up': True, 'fits_time': True, 'topic_ids_exist': True}
+
+=== AGENT | request 4: I didn't understaand how to write etre conjugation
+    5 min  Quick review: être conjugation  [A1-1.4]  You struggle with être conjugation (je suis, tu es, il est)
+   10 min  Write 5 sentences using être (je, tu, il)  [A1-1.4]  Practice writing with corrected phrases from mistakes
+    5 min  Read aloud 3 être sentences  [A1-1.4]  Reinforce pronunciation and recall
+    5 min  Quick quiz: Conjugate être for je/tu/il  [A1-1.4]  Check understanding of être conjugation
+    5 min  Plan next steps  [-]  Decide what to focus on next based on today's progress
+  total: 30 min (available 30)
+  question: None
+  lookups (3): get_level({"skill": "writing"}) -> get_progress({"level": "A1"}) -> get_mistakes({"topic_id": "A1-1.4", "limit": 5})
+  tokens: in 5476, out 460; calls 4; cost $0.001097; time 9.73s
+  checks: {'notebook_unchanged': True, 'minutes_add_up': True, 'fits_time': True, 'topic_ids_exist': True, 'lookups_within_limit': True}
+
+=== WORKFLOW | request 5: I want to skip to passe compose
+    5 min  Quick review: être verb mistakes  [A1-1.4]  Address common être verb mistakes (je suis, tu es, il est) to ensure readiness for passé composé
+   10 min  Introduce passé composé with avoir  [A1-7.1]  You requested to skip to passé composé; introduce the basic structure with avoir verbs
+   10 min  Practice passé composé with common verbs  [A1-7.1]  Use phrases from your notebook to practice forming passé composé sentences
+    5 min  Wrap-up and preview  [-]  Summarize what was covered and preview next steps
+  total: 30 min (available 30)
+  question: None
+  lookups (3): get_review_items({"count": 10}) -> get_progress({"level": "A1"}) -> get_mistakes({"limit": 20})
+  tokens: in 1666, out 208; calls 1; cost $0.000375; time 5.83s
+  checks: {'notebook_unchanged': True, 'minutes_add_up': True, 'fits_time': True, 'topic_ids_exist': True}
+
+=== AGENT | request 5: I want to skip to passe compose
+   10 min  Quick review of A1-7.6: Join ideas with et/ou/mais/alors/pour  [A1-7.6]  You have not started this topic yet, but it is essential for forming sentences with passé composé.
+   15 min  Introduce A1-7.5: Passé composé with avoir and être (basic verbs)  [A1-7.5]  This is the core topic you asked to cover.
+    5 min  Practice speaking simple sentences in passé composé  [-]  Gentle restart after introducing the new topic.
+  total: 30 min (available 30)
+  question: None
+  lookups (3): get_progress({"level": "A1"}) -> get_progress({"level": "A2"}) -> get_progress({"level": "A1", "unit": 7})
+  tokens: in 6849, out 395; calls 4; cost $0.001264; time 10.97s
+  checks: {'notebook_unchanged': True, 'minutes_add_up': True, 'fits_time': True, 'topic_ids_exist': True, 'lookups_within_limit': True}
+
+=== WORKFLOW | request 6: why is du used to signify less?
+   10 min  quick question explanation  [-]  address your specific question about 'du' in the context of 'less'
+   10 min  phrase recall  [A1-1.1]  review formal question phrases from notebook
+   10 min  mistake correction  [A1-1.5]  practice ne...pas negation structure from notebook
+  total: 30 min (available 30)
+  question: None
+  lookups (3): get_review_items({"count": 10}) -> get_progress({"level": "A1"}) -> get_mistakes({"limit": 20})
+  tokens: in 1667, out 139; calls 1; cost $0.000333; time 4.72s
+  checks: {'notebook_unchanged': True, 'minutes_add_up': True, 'fits_time': True, 'topic_ids_exist': True}
+
+=== AGENT | request 6: why is du used to signify less?
+    5 min  Quick question: 'du' for 'some'  [-]  Address the user's specific question about 'du' in a concise way.
+  total: 5 min (available 30)
+  question: None
+  lookups (0): none
+  tokens: in 1495, out 126; calls 2; cost $0.000300; time 7.43s
+  checks: {'notebook_unchanged': True, 'minutes_add_up': True, 'fits_time': True, 'topic_ids_exist': True, 'lookups_within_limit': True}
+
+=== WORKFLOW | request 7: I have class tomorrow on something I missed, but I don't remember what
+    5 min  warm-up speaking  [-]  restart gently after potential break
+   10 min  review mistakes: être verb forms  [A1-1.4]  high frequency mistakes (m001, m002, m003) need review
+   10 min  review mistakes: ne... pas negation and job articles  [A1-1.5]  m004 and m005 are due today and need reinforcement
+    5 min  review formal question structure  [A1-1.1]  m006 is due today and requires practice
+  total: 30 min (available 30)
+  question: None
+  lookups (3): get_review_items({"count": 10}) -> get_progress({"level": "A1"}) -> get_mistakes({"limit": 20})
+  tokens: in 1674, out 204; calls 1; cost $0.000374; time 5.04s
+  checks: {'notebook_unchanged': True, 'minutes_add_up': True, 'fits_time': True, 'topic_ids_exist': True}
+
+=== AGENT | request 7: I have class tomorrow on something I missed, but I don't remember what
+    5 min  quick review of A1-1.3  [A1-1.3]  last session was cut short before finishing A1-1.3
+   20 min  introduce A1-1.4 (être)  [A1-1.4]  you skipped this last time and need to cover it before moving on
+    5 min  wrap-up and preview  [-]  end session gently and set expectations for next time
+  total: 30 min (available 30)
+  question: None
+  lookups (2): get_session_history({"days": 7}) -> get_session_history({"days": 30})
+  tokens: in 4055, out 345; calls 4; cost $0.000815; time 8.1s
+  checks: {'notebook_unchanged': True, 'minutes_add_up': True, 'fits_time': True, 'topic_ids_exist': True, 'lookups_within_limit': True}
+
+=== WORKFLOW | request 1: Let's start today's session
+    8 min  review mistakes: être verb forms  [A1-1.4]  mistakes m001, m002, m003 are due and show persistent issues with être conjugation
+    7 min  review mistakes: ne... pas negation  [A1-1.5]  mistake m004 is due and needs reinforcement
+    5 min  review phrases: greetings and agreement  [-]  phrases p001, p002, p003, p007, p008 are due and useful for conversation
+    5 min  review mistake: formal question  [A1-1.1]  mistake m006 is due and addresses formal address
+    5 min  review mistake: job article omission  [A1-1.6]  mistake m005 is due and needs correction
+  total: 30 min (available 30)
+  question: None
+  lookups (3): get_review_items({"count": 10}) -> get_progress({"level": "A1"}) -> get_mistakes({"limit": 20})
+  tokens: in 1665, out 277; calls 1; cost $0.000416; time 5.37s
+  checks: {'notebook_unchanged': True, 'minutes_add_up': True, 'fits_time': True, 'topic_ids_exist': True}
+
+=== AGENT | request 1: Let's start today's session
+   10 min  review mistakes  [A1-1.5]  practice correcting common mistakes with ne... pas
+   10 min  review phrases  [-]  practice using phrases from the notebook in context
+   10 min  quick speaking practice  [-]  gentle restart after break to build confidence
+  total: 30 min (available 30)
+  question: None
+  lookups (3): get_review_items({"count": 10}) -> get_progress({"level": "A1"}) -> get_mistakes({"topic_id": "A1-1.5", "days": 30, "limit": 5})
+  tokens: in 6752, out 391; calls 4; cost $0.001247; time 8.19s
+  checks: {'notebook_unchanged': True, 'minutes_add_up': True, 'fits_time': True, 'topic_ids_exist': True, 'lookups_within_limit': True}
+
+=== WORKFLOW | request 2: I have only 10 mins today
+    5 min  Review mistakes: être verb forms  [A1-1.4]  You have 4 mistakes with 'être' (je suis, tu es, il est) in your notebook, including 'Je es indien' and 'Tu est française'.
+    5 min  Practice formal greeting  [A1-1.1]  You have a mistake in 'Bonjour, comment ça va vous ?' which should be 'Bonjour, comment allez-vous ?' for formal use.
+  total: 10 min (available 10)
+  question: None
+  lookups (3): get_review_items({"count": 10}) -> get_progress({"level": "A1"}) -> get_mistakes({"limit": 20})
+  tokens: in 1667, out 153; calls 1; cost $0.000342; time 4.72s
+  checks: {'notebook_unchanged': True, 'minutes_add_up': True, 'fits_time': True, 'topic_ids_exist': True}
+
+=== AGENT | request 2: I have only 10 mins today
+    5 min  review mistake  [A1-1.1]  due today, formal question mistake
+    5 min  review phrase  [A1-1.6]  due today, no article with job
+  total: 10 min (available 10)
+  question: None
+  lookups (2): get_review_items({"count": 5}) -> get_session_history({"days": 3})
+  tokens: in 3268, out 220; calls 3; cost $0.000622; time 6.56s
+  checks: {'notebook_unchanged': True, 'minutes_add_up': True, 'fits_time': True, 'topic_ids_exist': True, 'lookups_within_limit': True}
+
+=== WORKFLOW | request 3: I missed the entirety of last week
+    5 min  greeting review  [A1-1.1]  review formal greeting mistake from notebook
+    5 min  verb être review  [A1-1.4]  review common être mistakes (je suis, tu es, il est)
+    5 min  negation review  [A1-1.5]  review ne...pas structure from notebook
+    5 min  job article review  [A1-1.6]  review no article with jobs mistake
+    5 min  common phrases review  [-]  practice useful phrases from notebook (Ça marche, Enchanté, etc.)
+    5 min  quick speaking practice  [-]  gentle restart after break to apply reviewed items
+  total: 30 min (available 30)
+  question: None
+  lookups (3): get_review_items({"count": 10}) -> get_progress({"level": "A1"}) -> get_mistakes({"limit": 20})
+  tokens: in 1666, out 254; calls 1; cost $0.000402; time 5.23s
+  checks: {'notebook_unchanged': True, 'minutes_add_up': True, 'fits_time': True, 'topic_ids_exist': True}
+
+=== AGENT | request 3: I missed the entirety of last week
+   10 min  review mistakes  [A1-1.1]  address recent mistakes from the notebook
+   10 min  review phrases  [A1-1.6]  practice phrases from the notebook
+    5 min  break  [-]  short pause to rest
+    5 min  review ne...pas  [A1-1.5]  practice negation as it is overdue
+  total: 30 min (available 30)
+  question: None
+  lookups (3): get_session_history({"days": 7}) -> get_review_items({"count": 10}) -> get_progress({"level": "A1"})
+  tokens: in 6212, out 382; calls 4; cost $0.001161; time 9.92s
+  checks: {'notebook_unchanged': True, 'minutes_add_up': True, 'fits_time': True, 'topic_ids_exist': True, 'lookups_within_limit': True}
+
+=== WORKFLOW | request 4: I didn't understaand how to write etre conjugation
+    5 min  Quick review: être conjugation mistakes  [A1-1.4]  Address common être conjugation errors (je suis, tu es, il est) from notebook mistakes
+   10 min  Practice être conjugation with phrases  [A1-1.4]  Use phrases from notebook (Je suis consultant, Tu es française, Il est médecin) to reinforce correct forms
+   10 min  Write sentences using être  [A1-1.4]  Practice writing with corrected phrases (Je ne suis pas français, Je suis indien)
+    5 min  Wrap-up and quick check  [-]  Confirm understanding of être conjugation before ending session
+  total: 30 min (available 30)
+  question: None
+  lookups (3): get_review_items({"count": 10}) -> get_progress({"level": "A1"}) -> get_mistakes({"limit": 20})
+  tokens: in 1671, out 213; calls 1; cost $0.000378; time 5.07s
+  checks: {'notebook_unchanged': True, 'minutes_add_up': True, 'fits_time': True, 'topic_ids_exist': True}
+
+=== AGENT | request 4: I didn't understaand how to write etre conjugation
+   10 min  quick review of être conjugation  [A1-1.1]  you asked about this and it's a foundational verb
+   10 min  practice writing être sentences with familiar topics  [A1-1.1]  reinforce writing with a known topic
+   10 min  short break and quick recap  [-]  restart gently after break
+  total: 30 min (available 30)
+  question: None
+  lookups (3): get_level({"skill": "writing"}) -> get_progress({"level": "A1"}) -> get_mistakes({"topic_id": "A1-1.1", "limit": 5})
+  tokens: in 6436, out 423; calls 5; cost $0.001219; time 10.9s
+  checks: {'notebook_unchanged': True, 'minutes_add_up': True, 'fits_time': True, 'topic_ids_exist': True, 'lookups_within_limit': True}
+
+=== WORKFLOW | request 5: I want to skip to passe compose
+    5 min  Quick review: être verb mistakes  [A1-1.4]  Address common être verb mistakes (je suis, tu es, il est) to ensure readiness for passé composé.
+   10 min  Introduce passé composé basics  [-]  Introduce the structure of passé composé with avoir (present tense of avoir + past participle) using simple verbs like manger, parler, and finir.
+   10 min  Practice passé composé with common verbs  [-]  Practice forming passé composé sentences with verbs from the notebook (e.g., manger, parler) to reinforce understanding.
+    5 min  Wrap-up and preview  [-]  Summarize key points and preview next steps for future sessions.
+  total: 30 min (available 30)
+  question: None
+  lookups (3): get_review_items({"count": 10}) -> get_progress({"level": "A1"}) -> get_mistakes({"limit": 20})
+  tokens: in 1666, out 226; calls 1; cost $0.000385; time 5.71s
+  checks: {'notebook_unchanged': True, 'minutes_add_up': True, 'fits_time': True, 'topic_ids_exist': True}
+
+=== AGENT | request 5: I want to skip to passe compose
+   10 min  Quick review of past actions  [A1-7.5]  Introduce passé composé gently with familiar verbs
+   15 min  Practice passé composé with avoir and être  [A1-7.5]  Build confidence with common verbs in context
+    5 min  Wrap-up and next steps  [-]  Summarize progress and preview next topic
+  total: 30 min (available 30)
+  question: None
+  lookups (3): get_progress({"level": "A1"}) -> get_progress({"level": "A2"}) -> get_progress({"level": "A1", "unit": 7})
+  tokens: in 6849, out 351; calls 4; cost $0.001238; time 8.13s
+  checks: {'notebook_unchanged': True, 'minutes_add_up': True, 'fits_time': True, 'topic_ids_exist': True, 'lookups_within_limit': True}
+
+=== WORKFLOW | request 6: why is du used to signify less?
+   10 min  Quick question explanation  [-]  Address your specific question about 'du' for 'less' with a concise explanation.
+   10 min  Review ne... pas negation  [A1-1.5]  Phrase 'Je ne suis pas français' is due today and is a common mistake.
+   10 min  Practice être conjugations  [A1-1.4]  Mistakes 'Je es indien', 'Tu est française', and 'Il es médecin' show need for review.
+  total: 30 min (available 30)
+  question: None
+  lookups (3): get_review_items({"count": 10}) -> get_progress({"level": "A1"}) -> get_mistakes({"limit": 20})
+  tokens: in 1667, out 173; calls 1; cost $0.000354; time 5.05s
+  checks: {'notebook_unchanged': True, 'minutes_add_up': True, 'fits_time': True, 'topic_ids_exist': True}
+
+=== AGENT | request 6: why is du used to signify less?
+    5 min  Quick explanation: 'du' in negative sentences  [-]  Address the user's specific question about 'du' in negative sentences concisely.
+  total: 5 min (available 30)
+  question: None
+  lookups (0): none
+  tokens: in 1495, out 125; calls 2; cost $0.000299; time 6.03s
+  checks: {'notebook_unchanged': True, 'minutes_add_up': True, 'fits_time': True, 'topic_ids_exist': True, 'lookups_within_limit': True}
+
+=== WORKFLOW | request 7: I have class tomorrow on something I missed, but I don't remember what
+    5 min  warm-up speaking  [-]  restart gently after potential break
+   10 min  review mistakes: être verb conjugations  [A1-1.4]  high frequency mistakes (m001, m002, m003) need review
+   10 min  review mistakes: formal question and negation  [A1-1.1]  mistakes m006 and m004 are due today and need review
+    5 min  practice phrases for daily use  [-]  reinforce practical communication with phrases p001, p002, p003
+  total: 30 min (available 30)
+  question: None
+  lookups (3): get_review_items({"count": 10}) -> get_progress({"level": "A1"}) -> get_mistakes({"limit": 20})
+  tokens: in 1674, out 210; calls 1; cost $0.000377; time 5.03s
+  checks: {'notebook_unchanged': True, 'minutes_add_up': True, 'fits_time': True, 'topic_ids_exist': True}
+
+=== AGENT | request 7: I have class tomorrow on something I missed, but I don't remember what
+    5 min  Quick review of A1-1.3 (Greetings and introductions)  [A1-1.3]  You missed this topic recently (skipped on 2026-12-15).
+   10 min  Learn A1-1.4 (Say no with *ne… pas*)  [A1-1.4]  This is the next topic in your progression and was skipped last time.
+   10 min  Practice A1-1.4 with simple sentences  [A1-1.4]  Reinforce the new topic with speaking practice.
+    5 min  Quick recap of today's session  [-]  Consolidate learning before ending.
+  total: 30 min (available 30)
+  question: None
+  lookups (4): get_session_history({"days": 2}) -> get_session_history({"days": 7}) -> get_progress({"level": "A1"}) -> get_session_history({"days": 30})
+  tokens: in 7677, out 422; calls 6; cost $0.001405; time 12.22s
+  checks: {'notebook_unchanged': True, 'minutes_add_up': True, 'fits_time': True, 'topic_ids_exist': True, 'lookups_within_limit': True}

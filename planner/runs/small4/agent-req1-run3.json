@@ -1,0 +1,86 @@
+{
+  "planner": "agent",
+  "model": "mistral-small-2603",
+  "request_id": 1,
+  "request_kind": "normal",
+  "request": "Let's start today's session",
+  "minutes_available": 30,
+  "ran_at": "2026-12-24T19:00:54",
+  "seconds": 8.19,
+  "lookups": [
+    {
+      "tool": "get_review_items",
+      "arguments": {
+        "count": 10
+      },
+      "ok": true,
+      "error_kind": null,
+      "text": "{\"due_today_or_earlier\":15,\"items\":[{\"id\":\"m006\",\"type\":\"mistake\",\"phrase\":\"Bonjour, comment ça va vous ?\",\"correction\":\"Bonjour, comment allez-vous ?\",\"reason\":\"formal question\",\"topic_id\":\"A1-1.1\",\"due\":\"2026-12-18\"},{\"id\":\"p008\",\"type\":\"phrase\",\"french\":\"Je ne suis pas d'accord\",\"english\":\"I don't agree\",\"due\":\"2026-12-18\"},{\"id\":\"m005\",\"type\":\"mistake\",\"phrase\":\"Je suis un consultant\",\"correction\":\"Je suis consultant\",\"reason\":\"no article with a job\",\"topic_id\":\"A1-1.6\",\"due\":\"2026-12-19\"},{\"id\":\"p001\",\"type\":\"phrase\",\"french\":\"Ça marche\",\"english\":\"That works\",\"due\":\"2026-12-19\"},{\"id\":\"m004\",\"type\":\"mistake\",\"phrase\":\"Je suis pas français\",\"correction\":\"Je ne suis pas français\",\"reason\":\"ne... pas around the verb\",\"topic_id\":\"A1-1.5\",\"due\":\"2026-12-20\"},{\"id\":\"p003\",\"type\":\"phrase\",\"french\":\"Enchanté\",\"english\":\"Nice to meet you\",\"due\":\"2026-12-20\"},{\"id\":\"m002\",\"type\":\"mistake\",\"phrase\":\"Tu est française\",\"correction\":\"Tu es française\",\"reason\":\"être: tu es\",\"topic_id\":\"A1-1.4\",\"due\":\"2026-12-21\"},{\"id\":\"p002\",\"type\":\"phrase\",\"french\":\"Bonne journée\",\"english\":\"Have a good day\",\"due\":\"2026-12-21\"},{\"id\":\"p007\",\"type\":\"phrase\",\"french\":\"Pas de problème\",\"english\":\"No problem\",\"due\":\"2026-12-21\"},{\"id\":\"m001\",\"type\":\"mistake\",\"phrase\":\"Je es indien\",\"correction\":\"Je suis indien\",\"reason\":\"être: je suis, not je es\",\"topic_id\":\"A1-1.4\",\"due\":\"2026-12-22\"}]}",
+      "seconds": 0.007
+    },
+    {
+      "tool": "get_progress",
+      "arguments": {
+        "level": "A1"
+      },
+      "ok": true,
+      "error_kind": null,
+      "text": "{\"level\":\"A1\",\"topics\":51,\"mastered\":3,\"mastered_pct\":6,\"next_topic\":\"A1-1.5 Say no with *ne… pas*\",\"units\":{\"A1 Unit 1\":{\"name\":\"First contact\",\"topics\":7,\"not started\":3,\"learning\":1,\"mastered\":3},\"A1 Unit 2\":{\"name\":\"Me and my people\",\"topics\":8,\"not started\":8,\"learning\":0,\"mastered\":0},\"A1 Unit 3\":{\"name\":\"Numbers, time and routine\",\"topics\":7,\"not started\":7,\"learning\":0,\"mastered\":0},\"A1 Unit 4\":{\"name\":\"Food and shopping\",\"topics\":8,\"not started\":8,\"learning\":0,\"mastered\":0},\"A1 Unit 5\":{\"name\":\"Home, city and getting around\",\"topics\":7,\"not started\":7,\"learning\":0,\"mastered\":0},\"A1 Unit 6\":{\"name\":\"Making plans\",\"topics\":7,\"not started\":7,\"learning\":0,\"mastered\":0},\"A1 Unit 7\":{\"name\":\"First steps in the past, and writing\",\"topics\":7,\"not started\":7,\"learning\":0,\"mastered\":0}},\"skills\":{\"listening\":{\"not started\":21,\"learning\":0,\"mastered\":2,\"mastered_pct\":9},\"reading\":{\"not started\":12,\"learning\":0,\"mastered\":0,\"mastered_pct\":0},\"speaking\":{\"not started\":40,\"learning\":1,\"mastered\":3,\"mastered_pct\":7},\"writing\":{\"not started\":32,\"learning\":1,\"mastered\":1,\"mastered_pct\":3}}}",
+      "seconds": 0.006
+    },
+    {
+      "tool": "get_mistakes",
+      "arguments": {
+        "topic_id": "A1-1.5",
+        "days": 30,
+        "limit": 5
+      },
+      "ok": true,
+      "error_kind": null,
+      "text": "{\"found\":1,\"mistakes\":[{\"id\":\"m004\",\"topic_id\":\"A1-1.5\",\"phrase\":\"Je suis pas français\",\"correction\":\"Je ne suis pas français\",\"reason\":\"ne... pas around the verb\",\"times\":1,\"last_seen\":\"2026-12-16\"}]}",
+      "seconds": 0.006
+    }
+  ],
+  "refused_calls": [],
+  "model_turns": 4,
+  "format_retried": false,
+  "plan": {
+    "activities": [
+      {
+        "minutes": 10,
+        "activity": "review mistakes",
+        "topic_id": "A1-1.5",
+        "reason": "practice correcting common mistakes with ne... pas"
+      },
+      {
+        "minutes": 10,
+        "activity": "review phrases",
+        "topic_id": null,
+        "reason": "practice using phrases from the notebook in context"
+      },
+      {
+        "minutes": 10,
+        "activity": "quick speaking practice",
+        "topic_id": null,
+        "reason": "gentle restart after break to build confidence"
+      }
+    ],
+    "total_minutes": 30,
+    "question": null
+  },
+  "raw_reply": "{\"activities\": [{\"minutes\": 10, \"activity\": \"review mistakes\", \"topic_id\": \"A1-1.5\", \"reason\": \"practice correcting common mistakes with ne... pas\"}, {\"minutes\": 10, \"activity\": \"review phrases\", \"topic_id\": null, \"reason\": \"practice using phrases from the notebook in context\"}, {\"minutes\": 10, \"activity\": \"quick speaking practice\", \"topic_id\": null, \"reason\": \"gentle restart after break to build confidence\"}], \"total_minutes\": 30, \"question\": null}",
+  "usage": {
+    "calls": 4,
+    "prompt_tokens": 6752,
+    "completion_tokens": 391,
+    "cost_usd": 0.0012474
+  },
+  "checks": {
+    "notebook_unchanged": true,
+    "minutes_add_up": true,
+    "fits_time": true,
+    "topic_ids_exist": true,
+    "lookups_within_limit": true
+  },
+  "failures": []
+}

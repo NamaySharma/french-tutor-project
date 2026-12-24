@@ -1,0 +1,53 @@
+{
+  "planner": "agent",
+  "model": "ministral-3b-2512",
+  "request_id": 5,
+  "request_kind": "messy",
+  "request": "I want to skip to passe compose",
+  "minutes_available": 30,
+  "ran_at": "2026-12-24T18:42:48",
+  "seconds": 5.24,
+  "lookups": [],
+  "refused_calls": [],
+  "model_turns": 2,
+  "format_retried": false,
+  "plan": {
+    "activities": [
+      {
+        "minutes": 10,
+        "activity": "Review past tense (present/passe compose) with flashcards",
+        "topic_id": "A1-1.4",
+        "reason": "Ensure familiarity with past tense before introducing passe compose"
+      },
+      {
+        "minutes": 10,
+        "activity": "Greetings and introductions (A1-1.1) + simple past actions (A1-1.4)",
+        "topic_id": null,
+        "reason": "Build context for passe compose with familiar past scenarios"
+      },
+      {
+        "minutes": 10,
+        "activity": "Passe compose practice (A2-2.3) with real-life examples (e.g., 'J’ai mangé' + images)",
+        "topic_id": "A2-2.3",
+        "reason": "Direct introduction to passe compose with practical application"
+      }
+    ],
+    "total_minutes": 30,
+    "question": "Do you have any specific examples or phrases from your notebook to focus on for passe compose?"
+  },
+  "raw_reply": "{\"activities\": [\n    {\n        \"minutes\": 10,\n        \"activity\": \"Review past tense (present/passe compose) with flashcards\",\n        \"topic_id\": \"A1-1.4\",\n        \"reason\": \"Ensure familiarity with past tense before introducing passe compose\"\n    },\n    {\n        \"minutes\": 10,\n        \"activity\": \"Greetings and introductions (A1-1.1) + simple past actions (A1-1.4)\",\n        \"topic_id\": null,\n        \"reason\": \"Build context for passe compose with familiar past scenarios\"\n    },\n    {\n        \"minutes\": 10,\n        \"activity\": \"Passe compose practice (A2-2.3) with real-life examples (e.g., 'J’ai mangé' + images)\",\n        \"topic_id\": \"A2-2.3\",\n        \"reason\": \"Direct introduction to passe compose with practical application\"\n    }\n],\n\"total_minutes\": 30,\n\"question\": \"Do you have any specific examples or phrases from your notebook to focus on for passe compose?\"}",
+  "usage": {
+    "calls": 2,
+    "prompt_tokens": 1467,
+    "completion_tokens": 269,
+    "cost_usd": 0.0001736
+  },
+  "checks": {
+    "notebook_unchanged": true,
+    "minutes_add_up": true,
+    "fits_time": true,
+    "topic_ids_exist": true,
+    "lookups_within_limit": true
+  },
+  "failures": []
+}

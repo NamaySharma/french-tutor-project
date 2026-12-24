@@ -1,0 +1,74 @@
+{
+  "planner": "agent",
+  "model": "ministral-3b-2512",
+  "request_id": 1,
+  "request_kind": "normal",
+  "request": "Let's start today's session",
+  "minutes_available": 30,
+  "ran_at": "2026-12-24T18:30:06",
+  "seconds": 8.82,
+  "lookups": [
+    {
+      "tool": "get_review_items",
+      "arguments": {
+        "count": 5
+      },
+      "ok": true,
+      "error_kind": null,
+      "text": "{\"due_today_or_earlier\":15,\"items\":[{\"id\":\"m006\",\"type\":\"mistake\",\"phrase\":\"Bonjour, comment ça va vous ?\",\"correction\":\"Bonjour, comment allez-vous ?\",\"reason\":\"formal question\",\"topic_id\":\"A1-1.1\",\"due\":\"2026-12-18\"},{\"id\":\"p008\",\"type\":\"phrase\",\"french\":\"Je ne suis pas d'accord\",\"english\":\"I don't agree\",\"due\":\"2026-12-18\"},{\"id\":\"m005\",\"type\":\"mistake\",\"phrase\":\"Je suis un consultant\",\"correction\":\"Je suis consultant\",\"reason\":\"no article with a job\",\"topic_id\":\"A1-1.6\",\"due\":\"2026-12-19\"},{\"id\":\"p001\",\"type\":\"phrase\",\"french\":\"Ça marche\",\"english\":\"That works\",\"due\":\"2026-12-19\"},{\"id\":\"m004\",\"type\":\"mistake\",\"phrase\":\"Je suis pas français\",\"correction\":\"Je ne suis pas français\",\"reason\":\"ne... pas around the verb\",\"topic_id\":\"A1-1.5\",\"due\":\"2026-12-20\"}]}",
+      "seconds": 0.007
+    },
+    {
+      "tool": "get_level",
+      "arguments": {
+        "skill": null
+      },
+      "ok": true,
+      "error_kind": null,
+      "text": "{\"listening\":\"not tested yet\",\"reading\":\"not tested yet\",\"writing\":\"not tested yet\",\"speaking\":\"not tested yet\"}",
+      "seconds": 0.006
+    },
+    {
+      "tool": "get_session_history",
+      "arguments": {
+        "days": 1
+      },
+      "ok": true,
+      "error_kind": null,
+      "text": "{\"sessions\":[]}",
+      "seconds": 0.005
+    }
+  ],
+  "refused_calls": [],
+  "model_turns": 5,
+  "format_retried": true,
+  "plan": null,
+  "raw_reply": "{\"activities\": [\n    {\"minutes\": 5, \"activity\": \"review mistakes\", \"topic_id\": \"A1-1.1, A1-1.4, A1-1.5, A1-1.6\", \"reason\": \"correct 'Bonjour, comment ça va vous ?', 'Je suis pas français', and 'Je suis un consultant'\"},\n    {\"minutes\": 5, \"activity\": \"repeat phrases\", \"topic_id\": null, \"reason\": \"say 'Je ne suis pas d'accord' and 'Ça marche' aloud\"},\n    {\"minutes: 10, \"activity\": \"greetings and introductions\", \"topic_id\": \"A1-1.1\", \"reason\": \"practice formal greetings and responses\"},\n    {\"minutes: 10, \"activity\": \"job descriptions\", \"topic_id\": \"A1-1.6\", \"reason\": \"describe your job or a friend’s job without articles\"},\n    {\"minutes: 5, \"activity\": \"quick check\", \"topic_id\": null, \"reason\": \"ask: 'Comment ça va aujourd’hui?' and respond naturally\"},\n    {\"minutes: 5, \"activity\": \"break\", \"topic_id\": null, \"reason\": \"restart with a simple question like 'Tu connais cette phrase?'\"}\n],\n\"total_minutes\": 35,\n\"question\": \"Are you ready to start with a short speaking exercise to practice the phrases we reviewed?\"}",
+  "usage": {
+    "calls": 5,
+    "prompt_tokens": 7318,
+    "completion_tokens": 617,
+    "cost_usd": 0.0007935
+  },
+  "checks": {
+    "notebook_unchanged": true,
+    "lookups_within_limit": true
+  },
+  "failures": [
+    {
+      "kind": "format_error",
+      "tool": null,
+      "text": "not valid JSON (Expecting ':' delimiter)"
+    },
+    {
+      "kind": "format_error",
+      "tool": null,
+      "text": "not valid JSON (Expecting ':' delimiter)"
+    },
+    {
+      "kind": "no_plan",
+      "tool": null,
+      "text": "No valid plan after retry"
+    }
+  ]
+}

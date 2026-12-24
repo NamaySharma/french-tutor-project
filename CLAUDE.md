@@ -55,4 +55,4 @@ My real learning data is in `french-tutor-data/`, a separate folder on my comput
 - **End:** write `logs/YYYY-MM-DD.md`: what was built, what was tested, what is next, open questions
 
 ## Status
-Part 1: MCP server, done. Next: Part 2.
+Part 1: MCP server, done. Part 2: session planner, done (decision 003). Next: Part 3.

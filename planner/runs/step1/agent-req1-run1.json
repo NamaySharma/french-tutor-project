@@ -1,0 +1,86 @@
+{
+  "planner": "agent",
+  "model": "ministral-3b-2512",
+  "request_id": 1,
+  "request_kind": "normal",
+  "request": "Let's start today's session",
+  "minutes_available": 30,
+  "ran_at": "2026-12-24T18:33:39",
+  "seconds": 6.05,
+  "lookups": [
+    {
+      "tool": "get_level",
+      "arguments": {
+        "skill": null
+      },
+      "ok": true,
+      "error_kind": null,
+      "text": "{\"listening\":\"not tested yet\",\"reading\":\"not tested yet\",\"writing\":\"not tested yet\",\"speaking\":\"not tested yet\"}",
+      "seconds": 0.006
+    },
+    {
+      "tool": "get_review_items",
+      "arguments": {
+        "count": 5
+      },
+      "ok": true,
+      "error_kind": null,
+      "text": "{\"due_today_or_earlier\":15,\"items\":[{\"id\":\"m006\",\"type\":\"mistake\",\"phrase\":\"Bonjour, comment ça va vous ?\",\"correction\":\"Bonjour, comment allez-vous ?\",\"reason\":\"formal question\",\"topic_id\":\"A1-1.1\",\"due\":\"2026-12-18\"},{\"id\":\"p008\",\"type\":\"phrase\",\"french\":\"Je ne suis pas d'accord\",\"english\":\"I don't agree\",\"due\":\"2026-12-18\"},{\"id\":\"m005\",\"type\":\"mistake\",\"phrase\":\"Je suis un consultant\",\"correction\":\"Je suis consultant\",\"reason\":\"no article with a job\",\"topic_id\":\"A1-1.6\",\"due\":\"2026-12-19\"},{\"id\":\"p001\",\"type\":\"phrase\",\"french\":\"Ça marche\",\"english\":\"That works\",\"due\":\"2026-12-19\"},{\"id\":\"m004\",\"type\":\"mistake\",\"phrase\":\"Je suis pas français\",\"correction\":\"Je ne suis pas français\",\"reason\":\"ne... pas around the verb\",\"topic_id\":\"A1-1.5\",\"due\":\"2026-12-20\"}]}",
+      "seconds": 0.007
+    }
+  ],
+  "refused_calls": [],
+  "model_turns": 3,
+  "format_retried": false,
+  "plan": {
+    "activities": [
+      {
+        "minutes": 10,
+        "activity": "review formal greeting",
+        "topic_id": "A1-1.1",
+        "reason": "correcting 'ça va vous' to 'comment allez-vous'"
+      },
+      {
+        "minutes": 5,
+        "activity": "review agreement for jobs",
+        "topic_id": "A1-1.6",
+        "reason": "using 'Je suis consultant' instead of 'Je suis un consultant'"
+      },
+      {
+        "minutes": 5,
+        "activity": "review 'ne... pas' structure",
+        "topic_id": "A1-1.5",
+        "reason": "correcting 'Je suis pas français' to 'Je ne suis pas français'"
+      },
+      {
+        "minutes": 5,
+        "activity": "review agreement phrases",
+        "topic_id": null,
+        "reason": "practicing 'Je ne suis pas d'accord'"
+      },
+      {
+        "minutes": 5,
+        "activity": "review 'Ça marche'",
+        "topic_id": null,
+        "reason": "practicing the phrase for confirmation"
+      }
+    ],
+    "total_minutes": 30,
+    "question": "Which topic would you like to start with next? Should we move to introductions (A1-1.2) or practice expressions like 'Ça marche' in a conversation?"
+  },
+  "raw_reply": "{\"activities\": [\n    {\"minutes\": 10, \"activity\": \"review formal greeting\", \"topic_id\": \"A1-1.1\", \"reason\": \"correcting 'ça va vous' to 'comment allez-vous'\"},\n    {\"minutes\": 5, \"activity\": \"review agreement for jobs\", \"topic_id\": \"A1-1.6\", \"reason\": \"using 'Je suis consultant' instead of 'Je suis un consultant'\"},\n    {\"minutes\": 5, \"activity\": \"review 'ne... pas' structure\", \"topic_id\": \"A1-1.5\", \"reason\": \"correcting 'Je suis pas français' to 'Je ne suis pas français'\"},\n    {\"minutes\": 5, \"activity\": \"review agreement phrases\", \"topic_id\": null, \"reason\": \"practicing 'Je ne suis pas d'accord'\"},\n    {\"minutes\": 5, \"activity\": \"review 'Ça marche'\", \"topic_id\": null, \"reason\": \"practicing the phrase for confirmation\"}\n], \"total_minutes\": 30, \"question\": \"Which topic would you like to start with next? Should we move to introductions (A1-1.2) or practice expressions like 'Ça marche' in a conversation?\"}",
+  "usage": {
+    "calls": 3,
+    "prompt_tokens": 3787,
+    "completion_tokens": 297,
+    "cost_usd": 0.0004084
+  },
+  "checks": {
+    "notebook_unchanged": true,
+    "minutes_add_up": true,
+    "fits_time": true,
+    "topic_ids_exist": true,
+    "lookups_within_limit": true
+  },
+  "failures": []
+}

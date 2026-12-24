@@ -1,0 +1,62 @@
+{
+  "planner": "agent",
+  "model": "ministral-3b-2512",
+  "request_id": 2,
+  "request_kind": "normal",
+  "request": "I have only 10 mins today",
+  "minutes_available": 10,
+  "ran_at": "2026-12-24T18:42:29",
+  "seconds": 6.17,
+  "lookups": [
+    {
+      "tool": "get_review_items",
+      "arguments": {
+        "count": 5
+      },
+      "ok": true,
+      "error_kind": null,
+      "text": "{\"due_today_or_earlier\":15,\"items\":[{\"id\":\"m006\",\"type\":\"mistake\",\"phrase\":\"Bonjour, comment ça va vous ?\",\"correction\":\"Bonjour, comment allez-vous ?\",\"reason\":\"formal question\",\"topic_id\":\"A1-1.1\",\"due\":\"2026-12-18\"},{\"id\":\"p008\",\"type\":\"phrase\",\"french\":\"Je ne suis pas d'accord\",\"english\":\"I don't agree\",\"due\":\"2026-12-18\"},{\"id\":\"m005\",\"type\":\"mistake\",\"phrase\":\"Je suis un consultant\",\"correction\":\"Je suis consultant\",\"reason\":\"no article with a job\",\"topic_id\":\"A1-1.6\",\"due\":\"2026-12-19\"},{\"id\":\"p001\",\"type\":\"phrase\",\"french\":\"Ça marche\",\"english\":\"That works\",\"due\":\"2026-12-19\"},{\"id\":\"m004\",\"type\":\"mistake\",\"phrase\":\"Je suis pas français\",\"correction\":\"Je ne suis pas français\",\"reason\":\"ne... pas around the verb\",\"topic_id\":\"A1-1.5\",\"due\":\"2026-12-20\"}]}",
+      "seconds": 0.008
+    },
+    {
+      "tool": "get_level",
+      "arguments": {
+        "skill": null
+      },
+      "ok": true,
+      "error_kind": null,
+      "text": "{\"listening\":\"not tested yet\",\"reading\":\"not tested yet\",\"writing\":\"not tested yet\",\"speaking\":\"not tested yet\"}",
+      "seconds": 0.009
+    }
+  ],
+  "refused_calls": [],
+  "model_turns": 4,
+  "format_retried": false,
+  "plan": {
+    "activities": [
+      {
+        "minutes": 5,
+        "activity": "review formal greeting",
+        "topic_id": "A1-1.1",
+        "reason": "Correcting the formal question structure"
+      }
+    ],
+    "total_minutes": 10,
+    "question": "Do you want to focus on **Je suis consultant** or **Je ne suis pas français** first?"
+  },
+  "raw_reply": "{\"activities\": [\n    {\n        \"minutes\": 5,\n        \"activity\": \"review formal greeting\",\n        \"topic_id\": \"A1-1.1\",\n        \"reason\": \"Correcting the formal question structure\"\n    }\n],\n\"total_minutes\": 10,\n\"question\": \"Do you want to focus on **Je suis consultant** or **Je ne suis pas français** first?\"}",
+  "usage": {
+    "calls": 4,
+    "prompt_tokens": 4705,
+    "completion_tokens": 293,
+    "cost_usd": 0.0004998
+  },
+  "checks": {
+    "notebook_unchanged": true,
+    "minutes_add_up": false,
+    "fits_time": true,
+    "topic_ids_exist": true,
+    "lookups_within_limit": true
+  },
+  "failures": []
+}

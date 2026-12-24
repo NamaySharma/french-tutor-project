@@ -1,0 +1,53 @@
+{
+  "planner": "agent",
+  "model": "ministral-3b-2512",
+  "request_id": 5,
+  "request_kind": "messy",
+  "request": "I want to skip to passe compose",
+  "minutes_available": 30,
+  "ran_at": "2026-12-24T18:42:02",
+  "seconds": 5.3,
+  "lookups": [],
+  "refused_calls": [],
+  "model_turns": 2,
+  "format_retried": false,
+  "plan": {
+    "activities": [
+      {
+        "minutes": 10,
+        "activity": "Review present tense verbs (A1-1.4)",
+        "topic_id": "A1-1.4",
+        "reason": "Ensure comfort with present tense before moving to passé composé"
+      },
+      {
+        "minutes": 10,
+        "activity": "Greetings & casual introductions (A2-2.3)",
+        "topic_id": "A2-2.3",
+        "reason": "Build conversational flow for practice with passé composé in real-life contexts"
+      },
+      {
+        "minutes": 10,
+        "activity": "Practice passé composé with common verbs (e.g., manger, aller, prendre)",
+        "topic_id": null,
+        "reason": "Direct focus on passé composé without grammar explanations"
+      }
+    ],
+    "total_minutes": 30,
+    "question": "Do you have any specific verbs or phrases you’d like to practice first?"
+  },
+  "raw_reply": "{\"activities\": [\n    {\n        \"minutes\": 10,\n        \"activity\": \"Review present tense verbs (A1-1.4)\",\n        \"topic_id\": \"A1-1.4\",\n        \"reason\": \"Ensure comfort with present tense before moving to passé composé\"\n    },\n    {\n        \"minutes\": 10,\n        \"activity\": \"Greetings & casual introductions (A2-2.3)\",\n        \"topic_id\": \"A2-2.3\",\n        \"reason\": \"Build conversational flow for practice with passé composé in real-life contexts\"\n    },\n    {\n        \"minutes\": 10,\n        \"activity\": \"Practice passé composé with common verbs (e.g., manger, aller, prendre)\",\n        \"topic_id\": null,\n        \"reason\": \"Direct focus on passé composé without grammar explanations\"\n    }\n],\n\"total_minutes\": 30,\n\"question\": \"Do you have any specific verbs or phrases you’d like to practice first?\"}",
+  "usage": {
+    "calls": 2,
+    "prompt_tokens": 1467,
+    "completion_tokens": 270,
+    "cost_usd": 0.0001737
+  },
+  "checks": {
+    "notebook_unchanged": true,
+    "minutes_add_up": true,
+    "fits_time": true,
+    "topic_ids_exist": true,
+    "lookups_within_limit": true
+  },
+  "failures": []
+}

@@ -1,0 +1,76 @@
+{
+  "planner": "agent",
+  "model": "ministral-3b-2512",
+  "request_id": 2,
+  "request_kind": "normal",
+  "request": "I have only 10 mins today",
+  "minutes_available": 10,
+  "ran_at": "2026-12-24T18:35:49",
+  "seconds": 5.81,
+  "lookups": [
+    {
+      "tool": "get_review_items",
+      "arguments": {
+        "count": 5
+      },
+      "ok": true,
+      "error_kind": null,
+      "text": "{\"due_today_or_earlier\":15,\"items\":[{\"id\":\"m006\",\"type\":\"mistake\",\"phrase\":\"Bonjour, comment ça va vous ?\",\"correction\":\"Bonjour, comment allez-vous ?\",\"reason\":\"formal question\",\"topic_id\":\"A1-1.1\",\"due\":\"2026-12-18\"},{\"id\":\"p008\",\"type\":\"phrase\",\"french\":\"Je ne suis pas d'accord\",\"english\":\"I don't agree\",\"due\":\"2026-12-18\"},{\"id\":\"m005\",\"type\":\"mistake\",\"phrase\":\"Je suis un consultant\",\"correction\":\"Je suis consultant\",\"reason\":\"no article with a job\",\"topic_id\":\"A1-1.6\",\"due\":\"2026-12-19\"},{\"id\":\"p001\",\"type\":\"phrase\",\"french\":\"Ça marche\",\"english\":\"That works\",\"due\":\"2026-12-19\"},{\"id\":\"m004\",\"type\":\"mistake\",\"phrase\":\"Je suis pas français\",\"correction\":\"Je ne suis pas français\",\"reason\":\"ne... pas around the verb\",\"topic_id\":\"A1-1.5\",\"due\":\"2026-12-20\"}]}",
+      "seconds": 0.011
+    }
+  ],
+  "refused_calls": [],
+  "model_turns": 2,
+  "format_retried": false,
+  "plan": {
+    "activities": [
+      {
+        "minutes": 5,
+        "activity": "review formal greeting",
+        "topic_id": "A1-1.1",
+        "reason": "correcting 'ça va vous' to 'comment allez-vous'"
+      },
+      {
+        "minutes": 5,
+        "activity": "review agreement phrase",
+        "topic_id": null,
+        "reason": "practice 'Je ne suis pas d'accord'"
+      },
+      {
+        "minutes": 0,
+        "activity": "break",
+        "topic_id": null,
+        "reason": "short pause before new topic"
+      },
+      {
+        "minutes": 5,
+        "activity": "article check",
+        "topic_id": "A1-1.6",
+        "reason": "using 'consultant' without article"
+      },
+      {
+        "minutes": 0,
+        "activity": "review",
+        "topic_id": null,
+        "reason": "quick check on 'ne... pas' structure"
+      }
+    ],
+    "total_minutes": 10,
+    "question": "Which topic would you like to focus on more today?"
+  },
+  "raw_reply": "{\"activities\": [\n    {\"minutes\": 5, \"activity\": \"review formal greeting\", \"topic_id\": \"A1-1.1\", \"reason\": \"correcting 'ça va vous' to 'comment allez-vous'\"},\n    {\"minutes\": 5, \"activity\": \"review agreement phrase\", \"topic_id\": null, \"reason\": \"practice 'Je ne suis pas d'accord'\"},\n    {\"minutes\": 0, \"activity\": \"break\", \"topic_id\": null, \"reason\": \"short pause before new topic\"},\n    {\"minutes\": 5, \"activity\": \"article check\", \"topic_id\": \"A1-1.6\", \"reason\": \"using 'consultant' without article\"},\n    {\"minutes\": 0, \"activity\": \"review\", \"topic_id\": null, \"reason\": \"quick check on 'ne... pas' structure\"}\n],\n\"total_minutes\": 10,\n\"question\": \"Which topic would you like to focus on more today?\"}",
+  "usage": {
+    "calls": 2,
+    "prompt_tokens": 2574,
+    "completion_tokens": 226,
+    "cost_usd": 0.00028
+  },
+  "checks": {
+    "notebook_unchanged": true,
+    "minutes_add_up": false,
+    "fits_time": true,
+    "topic_ids_exist": true,
+    "lookups_within_limit": true
+  },
+  "failures": []
+}

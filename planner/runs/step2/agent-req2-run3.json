@@ -1,0 +1,58 @@
+{
+  "planner": "agent",
+  "model": "ministral-3b-2512",
+  "request_id": 2,
+  "request_kind": "normal",
+  "request": "I have only 10 mins today",
+  "minutes_available": 10,
+  "ran_at": "2026-12-24T18:43:16",
+  "seconds": 7.72,
+  "lookups": [
+    {
+      "tool": "get_review_items",
+      "arguments": {
+        "count": 5
+      },
+      "ok": true,
+      "error_kind": null,
+      "text": "{\"due_today_or_earlier\":15,\"items\":[{\"id\":\"m006\",\"type\":\"mistake\",\"phrase\":\"Bonjour, comment ça va vous ?\",\"correction\":\"Bonjour, comment allez-vous ?\",\"reason\":\"formal question\",\"topic_id\":\"A1-1.1\",\"due\":\"2026-12-18\"},{\"id\":\"p008\",\"type\":\"phrase\",\"french\":\"Je ne suis pas d'accord\",\"english\":\"I don't agree\",\"due\":\"2026-12-18\"},{\"id\":\"m005\",\"type\":\"mistake\",\"phrase\":\"Je suis un consultant\",\"correction\":\"Je suis consultant\",\"reason\":\"no article with a job\",\"topic_id\":\"A1-1.6\",\"due\":\"2026-12-19\"},{\"id\":\"p001\",\"type\":\"phrase\",\"french\":\"Ça marche\",\"english\":\"That works\",\"due\":\"2026-12-19\"},{\"id\":\"m004\",\"type\":\"mistake\",\"phrase\":\"Je suis pas français\",\"correction\":\"Je ne suis pas français\",\"reason\":\"ne... pas around the verb\",\"topic_id\":\"A1-1.5\",\"due\":\"2026-12-20\"}]}",
+      "seconds": 0.009
+    }
+  ],
+  "refused_calls": [],
+  "model_turns": 3,
+  "format_retried": false,
+  "plan": {
+    "activities": [
+      {
+        "minutes": 5,
+        "activity": "Review formal greeting correction",
+        "topic_id": "A1-1.1",
+        "reason": "Fixing 'ça va vous' to 'comment allez-vous'"
+      },
+      {
+        "minutes": 5,
+        "activity": "Quick phrase recall: 'Je ne suis pas d'accord'",
+        "topic_id": null,
+        "reason": "Practice the phrase from your notebook"
+      }
+    ],
+    "total_minutes": 10,
+    "question": "Do you want to start with the 'Je suis consultant' correction next?"
+  },
+  "raw_reply": "{\"activities\": [\n    {\"minutes\": 5, \"activity\": \"Review formal greeting correction\", \"topic_id\": \"A1-1.1\", \"reason\": \"Fixing 'ça va vous' to 'comment allez-vous'\"},\n    {\"minutes\": 5, \"activity\": \"Quick phrase recall: 'Je ne suis pas d'accord'\", \"topic_id\": null, \"reason\": \"Practice the phrase from your notebook\"}\n], \"total_minutes\": 10, \"question\": \"Do you want to start with the 'Je suis consultant' correction next?\"}",
+  "usage": {
+    "calls": 3,
+    "prompt_tokens": 3194,
+    "completion_tokens": 302,
+    "cost_usd": 0.0003496
+  },
+  "checks": {
+    "notebook_unchanged": true,
+    "minutes_add_up": true,
+    "fits_time": true,
+    "topic_ids_exist": true,
+    "lookups_within_limit": true
+  },
+  "failures": []
+}

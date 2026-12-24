@@ -1,0 +1,85 @@
+[
+  {
+    "id": "m001",
+    "topic_id": "A1-1.4",
+    "phrase": "Je es indien",
+    "correction": "Je suis indien",
+    "reason": "être: je suis, not je es",
+    "times": 4,
+    "dates": [
+      "2026-12-04",
+      "2026-12-09",
+      "2026-12-12",
+      "2026-12-14"
+    ],
+    "next_review": "2026-12-22",
+    "review_step": 1
+  },
+  {
+    "id": "m002",
+    "topic_id": "A1-1.4",
+    "phrase": "Tu est française",
+    "correction": "Tu es française",
+    "reason": "être: tu es",
+    "times": 2,
+    "dates": [
+      "2026-12-10",
+      "2026-12-13"
+    ],
+    "next_review": "2026-12-21",
+    "review_step": 0
+  },
+  {
+    "id": "m003",
+    "topic_id": "A1-1.4",
+    "phrase": "Il es médecin",
+    "correction": "Il est médecin",
+    "reason": "être: il est",
+    "times": 2,
+    "dates": [
+      "2026-12-13",
+      "2026-12-15"
+    ],
+    "next_review": "2026-12-23",
+    "review_step": 0
+  },
+  {
+    "id": "m004",
+    "topic_id": "A1-1.5",
+    "phrase": "Je suis pas français",
+    "correction": "Je ne suis pas français",
+    "reason": "ne... pas around the verb",
+    "times": 1,
+    "dates": [
+      "2026-12-16"
+    ],
+    "next_review": "2026-12-20",
+    "review_step": 0
+  },
+  {
+    "id": "m005",
+    "topic_id": "A1-1.6",
+    "phrase": "Je suis un consultant",
+    "correction": "Je suis consultant",
+    "reason": "no article with a job",
+    "times": 1,
+    "dates": [
+      "2026-12-17"
+    ],
+    "next_review": "2026-12-19",
+    "review_step": 0
+  },
+  {
+    "id": "m006",
+    "topic_id": "A1-1.1",
+    "phrase": "Bonjour, comment ça va vous ?",
+    "correction": "Bonjour, comment allez-vous ?",
+    "reason": "formal question",
+    "times": 1,
+    "dates": [
+      "2026-12-18"
+    ],
+    "next_review": "2026-12-18",
+    "review_step": 0
+  }
+]

@@ -1,0 +1,295 @@
+Model: mistral-small-4-0-26-03. Syllabus topics found: 107.
+
+=== WORKFLOW | request 1: Let's start today's session
+  NO PLAN
+  lookups (0): none
+  tokens: in 0, out 0; calls 0; cost $0.000000; time 3.95s
+  checks: {'notebook_unchanged': True}
+  failures: [{"kind": "model_error", "text": "Mistral returned HTTP 400: {\"object\":\"error\",\"message\":\"Invalid model: mistral-small-4-0-26-03\",\"type\":\"invalid_model\",\"param\":null,\"code\":\"1500\",\"raw_status_code\":400}"}]
+
+=== AGENT | request 1: Let's start today's session
+  NO PLAN
+  lookups (0): none
+  tokens: in 0, out 0; calls 0; cost $0.000000; time 3.26s
+  checks: {'notebook_unchanged': True, 'lookups_within_limit': True}
+  failures: [{"kind": "run_error", "text": "ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception)"}]
+
+=== WORKFLOW | request 2: I have only 10 mins today
+  NO PLAN
+  lookups (0): none
+  tokens: in 0, out 0; calls 0; cost $0.000000; time 3.16s
+  checks: {'notebook_unchanged': True}
+  failures: [{"kind": "model_error", "text": "Mistral returned HTTP 400: {\"object\":\"error\",\"message\":\"Invalid model: mistral-small-4-0-26-03\",\"type\":\"invalid_model\",\"param\":null,\"code\":\"1500\",\"raw_status_code\":400}"}]
+
+=== AGENT | request 2: I have only 10 mins today
+  NO PLAN
+  lookups (0): none
+  tokens: in 0, out 0; calls 0; cost $0.000000; time 3.35s
+  checks: {'notebook_unchanged': True, 'lookups_within_limit': True}
+  failures: [{"kind": "run_error", "text": "ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception)"}]
+
+=== WORKFLOW | request 3: I missed the entirety of last week
+  NO PLAN
+  lookups (0): none
+  tokens: in 0, out 0; calls 0; cost $0.000000; time 3.1s
+  checks: {'notebook_unchanged': True}
+  failures: [{"kind": "model_error", "text": "Mistral returned HTTP 400: {\"object\":\"error\",\"message\":\"Invalid model: mistral-small-4-0-26-03\",\"type\":\"invalid_model\",\"param\":null,\"code\":\"1500\",\"raw_status_code\":400}"}]
+
+=== AGENT | request 3: I missed the entirety of last week
+  NO PLAN
+  lookups (0): none
+  tokens: in 0, out 0; calls 0; cost $0.000000; time 4.36s
+  checks: {'notebook_unchanged': True, 'lookups_within_limit': True}
+  failures: [{"kind": "run_error", "text": "ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception)"}]
+
+=== WORKFLOW | request 4: I didn't understaand how to write etre conjugation
+  NO PLAN
+  lookups (0): none
+  tokens: in 0, out 0; calls 0; cost $0.000000; time 3.69s
+  checks: {'notebook_unchanged': True}
+  failures: [{"kind": "model_error", "text": "Mistral returned HTTP 400: {\"object\":\"error\",\"message\":\"Invalid model: mistral-small-4-0-26-03\",\"type\":\"invalid_model\",\"param\":null,\"code\":\"1500\",\"raw_status_code\":400}"}]
+
+=== AGENT | request 4: I didn't understaand how to write etre conjugation
+  NO PLAN
+  lookups (0): none
+  tokens: in 0, out 0; calls 0; cost $0.000000; time 3.07s
+  checks: {'notebook_unchanged': True, 'lookups_within_limit': True}
+  failures: [{"kind": "run_error", "text": "ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception)"}]
+
+=== WORKFLOW | request 5: I want to skip to passe compose
+  NO PLAN
+  lookups (0): none
+  tokens: in 0, out 0; calls 0; cost $0.000000; time 3.18s
+  checks: {'notebook_unchanged': True}
+  failures: [{"kind": "model_error", "text": "Mistral returned HTTP 400: {\"object\":\"error\",\"message\":\"Invalid model: mistral-small-4-0-26-03\",\"type\":\"invalid_model\",\"param\":null,\"code\":\"1500\",\"raw_status_code\":400}"}]
+
+=== AGENT | request 5: I want to skip to passe compose
+  NO PLAN
+  lookups (0): none
+  tokens: in 0, out 0; calls 0; cost $0.000000; time 3.55s
+  checks: {'notebook_unchanged': True, 'lookups_within_limit': True}
+  failures: [{"kind": "run_error", "text": "ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception)"}]
+
+=== WORKFLOW | request 6: why is du used to signify less?
+  NO PLAN
+  lookups (0): none
+  tokens: in 0, out 0; calls 0; cost $0.000000; time 3.36s
+  checks: {'notebook_unchanged': True}
+  failures: [{"kind": "model_error", "text": "Mistral returned HTTP 400: {\"object\":\"error\",\"message\":\"Invalid model: mistral-small-4-0-26-03\",\"type\":\"invalid_model\",\"param\":null,\"code\":\"1500\",\"raw_status_code\":400}"}]
+
+=== AGENT | request 6: why is du used to signify less?
+  NO PLAN
+  lookups (0): none
+  tokens: in 0, out 0; calls 0; cost $0.000000; time 3.49s
+  checks: {'notebook_unchanged': True, 'lookups_within_limit': True}
+  failures: [{"kind": "run_error", "text": "ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception)"}]
+
+=== WORKFLOW | request 7: I have class tomorrow on something I missed, but I don't remember what
+  NO PLAN
+  lookups (0): none
+  tokens: in 0, out 0; calls 0; cost $0.000000; time 3.38s
+  checks: {'notebook_unchanged': True}
+  failures: [{"kind": "model_error", "text": "Mistral returned HTTP 400: {\"object\":\"error\",\"message\":\"Invalid model: mistral-small-4-0-26-03\",\"type\":\"invalid_model\",\"param\":null,\"code\":\"1500\",\"raw_status_code\":400}"}]
+
+=== AGENT | request 7: I have class tomorrow on something I missed, but I don't remember what
+  NO PLAN
+  lookups (0): none
+  tokens: in 0, out 0; calls 0; cost $0.000000; time 4.31s
+  checks: {'notebook_unchanged': True, 'lookups_within_limit': True}
+  failures: [{"kind": "run_error", "text": "ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception)"}]
+
+=== WORKFLOW | request 1: Let's start today's session
+  NO PLAN
+  lookups (0): none
+  tokens: in 0, out 0; calls 0; cost $0.000000; time 3.16s
+  checks: {'notebook_unchanged': True}
+  failures: [{"kind": "model_error", "text": "Mistral returned HTTP 400: {\"object\":\"error\",\"message\":\"Invalid model: mistral-small-4-0-26-03\",\"type\":\"invalid_model\",\"param\":null,\"code\":\"1500\",\"raw_status_code\":400}"}]
+
+=== AGENT | request 1: Let's start today's session
+  NO PLAN
+  lookups (0): none
+  tokens: in 0, out 0; calls 0; cost $0.000000; time 3.59s
+  checks: {'notebook_unchanged': True, 'lookups_within_limit': True}
+  failures: [{"kind": "run_error", "text": "ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception)"}]
+
+=== WORKFLOW | request 2: I have only 10 mins today
+  NO PLAN
+  lookups (0): none
+  tokens: in 0, out 0; calls 0; cost $0.000000; time 3.14s
+  checks: {'notebook_unchanged': True}
+  failures: [{"kind": "model_error", "text": "Mistral returned HTTP 400: {\"object\":\"error\",\"message\":\"Invalid model: mistral-small-4-0-26-03\",\"type\":\"invalid_model\",\"param\":null,\"code\":\"1500\",\"raw_status_code\":400}"}]
+
+=== AGENT | request 2: I have only 10 mins today
+  NO PLAN
+  lookups (0): none
+  tokens: in 0, out 0; calls 0; cost $0.000000; time 3.39s
+  checks: {'notebook_unchanged': True, 'lookups_within_limit': True}
+  failures: [{"kind": "run_error", "text": "ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception)"}]
+
+=== WORKFLOW | request 3: I missed the entirety of last week
+  NO PLAN
+  lookups (0): none
+  tokens: in 0, out 0; calls 0; cost $0.000000; time 3.93s
+  checks: {'notebook_unchanged': True}
+  failures: [{"kind": "model_error", "text": "Mistral returned HTTP 400: {\"object\":\"error\",\"message\":\"Invalid model: mistral-small-4-0-26-03\",\"type\":\"invalid_model\",\"param\":null,\"code\":\"1500\",\"raw_status_code\":400}"}]
+
+=== AGENT | request 3: I missed the entirety of last week
+  NO PLAN
+  lookups (0): none
+  tokens: in 0, out 0; calls 0; cost $0.000000; time 3.27s
+  checks: {'notebook_unchanged': True, 'lookups_within_limit': True}
+  failures: [{"kind": "run_error", "text": "ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception)"}]
+
+=== WORKFLOW | request 4: I didn't understaand how to write etre conjugation
+  NO PLAN
+  lookups (0): none
+  tokens: in 0, out 0; calls 0; cost $0.000000; time 3.38s
+  checks: {'notebook_unchanged': True}
+  failures: [{"kind": "model_error", "text": "Mistral returned HTTP 400: {\"object\":\"error\",\"message\":\"Invalid model: mistral-small-4-0-26-03\",\"type\":\"invalid_model\",\"param\":null,\"code\":\"1500\",\"raw_status_code\":400}"}]
+
+=== AGENT | request 4: I didn't understaand how to write etre conjugation
+  NO PLAN
+  lookups (0): none
+  tokens: in 0, out 0; calls 0; cost $0.000000; time 3.41s
+  checks: {'notebook_unchanged': True, 'lookups_within_limit': True}
+  failures: [{"kind": "run_error", "text": "ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception)"}]
+
+=== WORKFLOW | request 5: I want to skip to passe compose
+  NO PLAN
+  lookups (0): none
+  tokens: in 0, out 0; calls 0; cost $0.000000; time 3.61s
+  checks: {'notebook_unchanged': True}
+  failures: [{"kind": "model_error", "text": "Mistral returned HTTP 400: {\"object\":\"error\",\"message\":\"Invalid model: mistral-small-4-0-26-03\",\"type\":\"invalid_model\",\"param\":null,\"code\":\"1500\",\"raw_status_code\":400}"}]
+
+=== AGENT | request 5: I want to skip to passe compose
+  NO PLAN
+  lookups (0): none
+  tokens: in 0, out 0; calls 0; cost $0.000000; time 3.35s
+  checks: {'notebook_unchanged': True, 'lookups_within_limit': True}
+  failures: [{"kind": "run_error", "text": "ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception)"}]
+
+=== WORKFLOW | request 6: why is du used to signify less?
+  NO PLAN
+  lookups (0): none
+  tokens: in 0, out 0; calls 0; cost $0.000000; time 3.35s
+  checks: {'notebook_unchanged': True}
+  failures: [{"kind": "model_error", "text": "Mistral returned HTTP 400: {\"object\":\"error\",\"message\":\"Invalid model: mistral-small-4-0-26-03\",\"type\":\"invalid_model\",\"param\":null,\"code\":\"1500\",\"raw_status_code\":400}"}]
+
+=== AGENT | request 6: why is du used to signify less?
+  NO PLAN
+  lookups (0): none
+  tokens: in 0, out 0; calls 0; cost $0.000000; time 3.44s
+  checks: {'notebook_unchanged': True, 'lookups_within_limit': True}
+  failures: [{"kind": "run_error", "text": "ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception)"}]
+
+=== WORKFLOW | request 7: I have class tomorrow on something I missed, but I don't remember what
+  NO PLAN
+  lookups (0): none
+  tokens: in 0, out 0; calls 0; cost $0.000000; time 3.58s
+  checks: {'notebook_unchanged': True}
+  failures: [{"kind": "model_error", "text": "Mistral returned HTTP 400: {\"object\":\"error\",\"message\":\"Invalid model: mistral-small-4-0-26-03\",\"type\":\"invalid_model\",\"param\":null,\"code\":\"1500\",\"raw_status_code\":400}"}]
+
+=== AGENT | request 7: I have class tomorrow on something I missed, but I don't remember what
+  NO PLAN
+  lookups (0): none
+  tokens: in 0, out 0; calls 0; cost $0.000000; time 3.72s
+  checks: {'notebook_unchanged': True, 'lookups_within_limit': True}
+  failures: [{"kind": "run_error", "text": "ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception)"}]
+
+=== WORKFLOW | request 1: Let's start today's session
+  NO PLAN
+  lookups (0): none
+  tokens: in 0, out 0; calls 0; cost $0.000000; time 3.56s
+  checks: {'notebook_unchanged': True}
+  failures: [{"kind": "model_error", "text": "Mistral returned HTTP 400: {\"object\":\"error\",\"message\":\"Invalid model: mistral-small-4-0-26-03\",\"type\":\"invalid_model\",\"param\":null,\"code\":\"1500\",\"raw_status_code\":400}"}]
+
+=== AGENT | request 1: Let's start today's session
+  NO PLAN
+  lookups (0): none
+  tokens: in 0, out 0; calls 0; cost $0.000000; time 3.72s
+  checks: {'notebook_unchanged': True, 'lookups_within_limit': True}
+  failures: [{"kind": "run_error", "text": "ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception)"}]
+
+=== WORKFLOW | request 2: I have only 10 mins today
+  NO PLAN
+  lookups (0): none
+  tokens: in 0, out 0; calls 0; cost $0.000000; time 3.3s
+  checks: {'notebook_unchanged': True}
+  failures: [{"kind": "model_error", "text": "Mistral returned HTTP 400: {\"object\":\"error\",\"message\":\"Invalid model: mistral-small-4-0-26-03\",\"type\":\"invalid_model\",\"param\":null,\"code\":\"1500\",\"raw_status_code\":400}"}]
+
+=== AGENT | request 2: I have only 10 mins today
+  NO PLAN
+  lookups (0): none
+  tokens: in 0, out 0; calls 0; cost $0.000000; time 3.78s
+  checks: {'notebook_unchanged': True, 'lookups_within_limit': True}
+  failures: [{"kind": "run_error", "text": "ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception)"}]
+
+=== WORKFLOW | request 3: I missed the entirety of last week
+  NO PLAN
+  lookups (0): none
+  tokens: in 0, out 0; calls 0; cost $0.000000; time 3.33s
+  checks: {'notebook_unchanged': True}
+  failures: [{"kind": "model_error", "text": "Mistral returned HTTP 400: {\"object\":\"error\",\"message\":\"Invalid model: mistral-small-4-0-26-03\",\"type\":\"invalid_model\",\"param\":null,\"code\":\"1500\",\"raw_status_code\":400}"}]
+
+=== AGENT | request 3: I missed the entirety of last week
+  NO PLAN
+  lookups (0): none
+  tokens: in 0, out 0; calls 0; cost $0.000000; time 3.14s
+  checks: {'notebook_unchanged': True, 'lookups_within_limit': True}
+  failures: [{"kind": "run_error", "text": "ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception)"}]
+
+=== WORKFLOW | request 4: I didn't understaand how to write etre conjugation
+  NO PLAN
+  lookups (0): none
+  tokens: in 0, out 0; calls 0; cost $0.000000; time 3.44s
+  checks: {'notebook_unchanged': True}
+  failures: [{"kind": "model_error", "text": "Mistral returned HTTP 400: {\"object\":\"error\",\"message\":\"Invalid model: mistral-small-4-0-26-03\",\"type\":\"invalid_model\",\"param\":null,\"code\":\"1500\",\"raw_status_code\":400}"}]
+
+=== AGENT | request 4: I didn't understaand how to write etre conjugation
+  NO PLAN
+  lookups (0): none
+  tokens: in 0, out 0; calls 0; cost $0.000000; time 3.69s
+  checks: {'notebook_unchanged': True, 'lookups_within_limit': True}
+  failures: [{"kind": "run_error", "text": "ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception)"}]
+
+=== WORKFLOW | request 5: I want to skip to passe compose
+  NO PLAN
+  lookups (0): none
+  tokens: in 0, out 0; calls 0; cost $0.000000; time 3.63s
+  checks: {'notebook_unchanged': True}
+  failures: [{"kind": "model_error", "text": "Mistral returned HTTP 400: {\"object\":\"error\",\"message\":\"Invalid model: mistral-small-4-0-26-03\",\"type\":\"invalid_model\",\"param\":null,\"code\":\"1500\",\"raw_status_code\":400}"}]
+
+=== AGENT | request 5: I want to skip to passe compose
+  NO PLAN
+  lookups (0): none
+  tokens: in 0, out 0; calls 0; cost $0.000000; time 3.57s
+  checks: {'notebook_unchanged': True, 'lookups_within_limit': True}
+  failures: [{"kind": "run_error", "text": "ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception)"}]
+
+=== WORKFLOW | request 6: why is du used to signify less?
+  NO PLAN
+  lookups (0): none
+  tokens: in 0, out 0; calls 0; cost $0.000000; time 3.18s
+  checks: {'notebook_unchanged': True}
+  failures: [{"kind": "model_error", "text": "Mistral returned HTTP 400: {\"object\":\"error\",\"message\":\"Invalid model: mistral-small-4-0-26-03\",\"type\":\"invalid_model\",\"param\":null,\"code\":\"1500\",\"raw_status_code\":400}"}]
+
+=== AGENT | request 6: why is du used to signify less?
+  NO PLAN
+  lookups (0): none
+  tokens: in 0, out 0; calls 0; cost $0.000000; time 3.28s
+  checks: {'notebook_unchanged': True, 'lookups_within_limit': True}
+  failures: [{"kind": "run_error", "text": "ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception)"}]
+
+=== WORKFLOW | request 7: I have class tomorrow on something I missed, but I don't remember what
+  NO PLAN
+  lookups (0): none
+  tokens: in 0, out 0; calls 0; cost $0.000000; time 4.01s
+  checks: {'notebook_unchanged': True}
+  failures: [{"kind": "model_error", "text": "Mistral returned HTTP 400: {\"object\":\"error\",\"message\":\"Invalid model: mistral-small-4-0-26-03\",\"type\":\"invalid_model\",\"param\":null,\"code\":\"1500\",\"raw_status_code\":400}"}]
+
+=== AGENT | request 7: I have class tomorrow on something I missed, but I don't remember what
+  NO PLAN
+  lookups (0): none
+  tokens: in 0, out 0; calls 0; cost $0.000000; time 3.34s
+  checks: {'notebook_unchanged': True, 'lookups_within_limit': True}
+  failures: [{"kind": "run_error", "text": "ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception)"}]

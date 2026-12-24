@@ -1,0 +1,77 @@
+{
+  "A1-1.1": {
+    "status": "mastered",
+    "count": 4,
+    "mastered_on": "2026-12-12",
+    "uses": [
+      {
+        "date": "2026-12-04",
+        "evidence": "Bonjour, vous allez bien ?"
+      },
+      {
+        "date": "2026-12-04",
+        "evidence": "Bonjour Marie, ça va ?"
+      },
+      {
+        "date": "2026-12-12",
+        "evidence": "Bonjour, comment allez-vous ?"
+      },
+      {
+        "date": "2026-12-12",
+        "evidence": "Salut, ça va ?"
+      }
+    ]
+  },
+  "A1-1.2": {
+    "status": "mastered",
+    "count": 4,
+    "mastered_on": "2026-12-11",
+    "uses": [
+      {
+        "date": "2026-12-06",
+        "evidence": "Je m'appelle Paul"
+      },
+      {
+        "date": "2026-12-06",
+        "evidence": "Voici mon ami Luc"
+      },
+      {
+        "date": "2026-12-11",
+        "evidence": "Je m'appelle Sara"
+      },
+      {
+        "date": "2026-12-11",
+        "evidence": "Voici ma sœur"
+      }
+    ]
+  },
+  "A1-1.3": {
+    "status": "mastered",
+    "count": 4,
+    "mastered_on": "2026-12-13",
+    "uses": [
+      {
+        "date": "2026-12-08",
+        "evidence": "Ça s'écrit P-A-U-L"
+      },
+      {
+        "date": "2026-12-08",
+        "evidence": "Mon email, c'est paul at mail"
+      },
+      {
+        "date": "2026-12-13",
+        "evidence": "Ça s'écrit S-A-R-A"
+      },
+      {
+        "date": "2026-12-13",
+        "evidence": "Mon numéro, c'est zéro six"
+      }
+    ]
+  },
+  "A1-1.4": {
+    "status": "learning",
+    "count": 0,
+    "mastered_on": null,
+    "uses": []
+  }
+}

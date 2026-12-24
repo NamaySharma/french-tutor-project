@@ -1,0 +1,85 @@
+{
+  "planner": "agent",
+  "model": "mistral-small-2603",
+  "request_id": 5,
+  "request_kind": "messy",
+  "request": "I want to skip to passe compose",
+  "minutes_available": 30,
+  "ran_at": "2026-12-24T18:58:35",
+  "seconds": 7.86,
+  "lookups": [
+    {
+      "tool": "get_progress",
+      "arguments": {
+        "level": "A1"
+      },
+      "ok": true,
+      "error_kind": null,
+      "text": "{\"level\":\"A1\",\"topics\":51,\"mastered\":3,\"mastered_pct\":6,\"next_topic\":\"A1-1.5 Say no with *ne… pas*\",\"units\":{\"A1 Unit 1\":{\"name\":\"First contact\",\"topics\":7,\"not started\":3,\"learning\":1,\"mastered\":3},\"A1 Unit 2\":{\"name\":\"Me and my people\",\"topics\":8,\"not started\":8,\"learning\":0,\"mastered\":0},\"A1 Unit 3\":{\"name\":\"Numbers, time and routine\",\"topics\":7,\"not started\":7,\"learning\":0,\"mastered\":0},\"A1 Unit 4\":{\"name\":\"Food and shopping\",\"topics\":8,\"not started\":8,\"learning\":0,\"mastered\":0},\"A1 Unit 5\":{\"name\":\"Home, city and getting around\",\"topics\":7,\"not started\":7,\"learning\":0,\"mastered\":0},\"A1 Unit 6\":{\"name\":\"Making plans\",\"topics\":7,\"not started\":7,\"learning\":0,\"mastered\":0},\"A1 Unit 7\":{\"name\":\"First steps in the past, and writing\",\"topics\":7,\"not started\":7,\"learning\":0,\"mastered\":0}},\"skills\":{\"listening\":{\"not started\":21,\"learning\":0,\"mastered\":2,\"mastered_pct\":9},\"reading\":{\"not started\":12,\"learning\":0,\"mastered\":0,\"mastered_pct\":0},\"speaking\":{\"not started\":40,\"learning\":1,\"mastered\":3,\"mastered_pct\":7},\"writing\":{\"not started\":32,\"learning\":1,\"mastered\":1,\"mastered_pct\":3}}}",
+      "seconds": 0.007
+    },
+    {
+      "tool": "get_progress",
+      "arguments": {
+        "level": "A2"
+      },
+      "ok": true,
+      "error_kind": null,
+      "text": "{\"level\":\"A2\",\"topics\":56,\"mastered\":0,\"mastered_pct\":0,\"next_topic\":\"A2-1.1 Start, keep going and end a conversation\",\"units\":{\"A2 Unit 1\":{\"name\":\"Real conversations\",\"topics\":7,\"not started\":7,\"learning\":0,\"mastered\":0},\"A2 Unit 2\":{\"name\":\"Telling a story\",\"topics\":7,\"not started\":7,\"learning\":0,\"mastered\":0},\"A2 Unit 3\":{\"name\":\"Opinions and feelings\",\"topics\":6,\"not started\":6,\"learning\":0,\"mastered\":0},\"A2 Unit 4\":{\"name\":\"Shopping and comparing\",\"topics\":8,\"not started\":8,\"learning\":0,\"mastered\":0},\"A2 Unit 5\":{\"name\":\"Getting things done\",\"topics\":7,\"not started\":7,\"learning\":0,\"mastered\":0},\"A2 Unit 6\":{\"name\":\"Travel and places\",\"topics\":7,\"not started\":7,\"learning\":0,\"mastered\":0},\"A2 Unit 7\":{\"name\":\"Work, plans and the future\",\"topics\":7,\"not started\":7,\"learning\":0,\"mastered\":0},\"A2 Unit 8\":{\"name\":\"Messages and social life\",\"topics\":7,\"not started\":7,\"learning\":0,\"mastered\":0}},\"skills\":{\"listening\":{\"not started\":26,\"learning\":0,\"mastered\":0,\"mastered_pct\":0},\"reading\":{\"not started\":16,\"learning\":0,\"mastered\":0,\"mastered_pct\":0},\"speaking\":{\"not started\":46,\"learning\":0,\"mastered\":0,\"mastered_pct\":0},\"writing\":{\"not started\":36,\"learning\":0,\"mastered\":0,\"mastered_pct\":0}}}",
+      "seconds": 0.005
+    },
+    {
+      "tool": "get_progress",
+      "arguments": {
+        "level": "A1",
+        "unit": 7
+      },
+      "ok": true,
+      "error_kind": null,
+      "text": "{\"level\":\"A1\",\"unit\":7,\"name\":\"First steps in the past, and writing\",\"topics\":[{\"id\":\"A1-7.1\",\"name\":\"Say what I did, in a few sentences\",\"status\":\"not started\",\"count\":0},{\"id\":\"A1-7.2\",\"name\":\"Fill in a form with my details\",\"status\":\"not started\",\"count\":0},{\"id\":\"A1-7.3\",\"name\":\"Write a short message of 40 words or more\",\"status\":\"not started\",\"count\":0},{\"id\":\"A1-7.4\",\"name\":\"Understand a short, slow message or voicemail\",\"status\":\"not started\",\"count\":0},{\"id\":\"A1-7.5\",\"name\":\"*Passé composé* with *avoir*, and *être* for a few verbs\",\"status\":\"not started\",\"count\":0},{\"id\":\"A1-7.6\",\"name\":\"Join ideas: *et, ou, mais, alors, pour*\",\"status\":\"not started\",\"count\":0},{\"id\":\"A1-7.7\",\"name\":\"Nasal sounds, *u* vs *ou*, basic linking between words\",\"status\":\"not started\",\"count\":0}],\"next_topic\":\"A1-1.5 Say no with *ne… pas*\"}",
+      "seconds": 0.005
+    }
+  ],
+  "refused_calls": [],
+  "model_turns": 4,
+  "format_retried": false,
+  "plan": {
+    "activities": [
+      {
+        "minutes": 10,
+        "activity": "Quick review of past actions",
+        "topic_id": "A1-7.5",
+        "reason": "Introduce passé composé gently by recalling past actions you did recently"
+      },
+      {
+        "minutes": 15,
+        "activity": "Practice passé composé with avoir",
+        "topic_id": "A1-7.5",
+        "reason": "Build confidence with common verbs in context"
+      },
+      {
+        "minutes": 5,
+        "activity": "Wrap-up and next steps",
+        "topic_id": null,
+        "reason": "End session positively and preview next topic"
+      }
+    ],
+    "total_minutes": 30,
+    "question": null
+  },
+  "raw_reply": "{\"activities\": [{\"minutes\": 10, \"activity\": \"Quick review of past actions\", \"topic_id\": \"A1-7.5\", \"reason\": \"Introduce passé composé gently by recalling past actions you did recently\"}, {\"minutes\": 15, \"activity\": \"Practice passé composé with avoir\", \"topic_id\": \"A1-7.5\", \"reason\": \"Build confidence with common verbs in context\"}, {\"minutes\": 5, \"activity\": \"Wrap-up and next steps\", \"topic_id\": null, \"reason\": \"End session positively and preview next topic\"}], \"total_minutes\": 30, \"question\": null}",
+  "usage": {
+    "calls": 4,
+    "prompt_tokens": 6849,
+    "completion_tokens": 352,
+    "cost_usd": 0.00123855
+  },
+  "checks": {
+    "notebook_unchanged": true,
+    "minutes_add_up": true,
+    "fits_time": true,
+    "topic_ids_exist": true,
+    "lookups_within_limit": true
+  },
+  "failures": []
+}

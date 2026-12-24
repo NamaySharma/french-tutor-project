@@ -1,0 +1,90 @@
+{
+  "planner": "agent",
+  "model": "ministral-3b-2512",
+  "request_id": 1,
+  "request_kind": "normal",
+  "request": "Let's start today's session",
+  "minutes_available": 30,
+  "ran_at": "2026-12-24T18:35:38",
+  "seconds": 7.49,
+  "lookups": [
+    {
+      "tool": "get_level",
+      "arguments": {
+        "skill": null
+      },
+      "ok": true,
+      "error_kind": null,
+      "text": "{\"listening\":\"not tested yet\",\"reading\":\"not tested yet\",\"writing\":\"not tested yet\",\"speaking\":\"not tested yet\"}",
+      "seconds": 0.005
+    },
+    {
+      "tool": "get_review_items",
+      "arguments": {
+        "count": 5
+      },
+      "ok": true,
+      "error_kind": null,
+      "text": "{\"due_today_or_earlier\":15,\"items\":[{\"id\":\"m006\",\"type\":\"mistake\",\"phrase\":\"Bonjour, comment ça va vous ?\",\"correction\":\"Bonjour, comment allez-vous ?\",\"reason\":\"formal question\",\"topic_id\":\"A1-1.1\",\"due\":\"2026-12-18\"},{\"id\":\"p008\",\"type\":\"phrase\",\"french\":\"Je ne suis pas d'accord\",\"english\":\"I don't agree\",\"due\":\"2026-12-18\"},{\"id\":\"m005\",\"type\":\"mistake\",\"phrase\":\"Je suis un consultant\",\"correction\":\"Je suis consultant\",\"reason\":\"no article with a job\",\"topic_id\":\"A1-1.6\",\"due\":\"2026-12-19\"},{\"id\":\"p001\",\"type\":\"phrase\",\"french\":\"Ça marche\",\"english\":\"That works\",\"due\":\"2026-12-19\"},{\"id\":\"m004\",\"type\":\"mistake\",\"phrase\":\"Je suis pas français\",\"correction\":\"Je ne suis pas français\",\"reason\":\"ne... pas around the verb\",\"topic_id\":\"A1-1.5\",\"due\":\"2026-12-20\"}]}",
+      "seconds": 0.007
+    },
+    {
+      "tool": "get_session_history",
+      "arguments": {
+        "days": 1
+      },
+      "ok": true,
+      "error_kind": null,
+      "text": "{\"sessions\":[]}",
+      "seconds": 0.006
+    }
+  ],
+  "refused_calls": [],
+  "model_turns": 3,
+  "format_retried": false,
+  "plan": {
+    "activities": [
+      {
+        "minutes": 10,
+        "activity": "review phrases",
+        "topic_id": null,
+        "reason": "review 'Je ne suis pas d'accord' and 'Ça marche' (p008, p001)"
+      },
+      {
+        "minutes": 5,
+        "activity": "mistake check",
+        "topic_id": "A1-1.1",
+        "reason": "review 'Bonjour, comment ça va vous ?' → 'Bonjour, comment allez-vous ?' (m006)"
+      },
+      {
+        "minutes": 5,
+        "activity": "article check",
+        "topic_id": "A1-1.6",
+        "reason": "review 'Je suis un consultant' → 'Je suis consultant' (m005)"
+      },
+      {
+        "minutes": 5,
+        "activity": "negation practice",
+        "topic_id": "A1-1.5",
+        "reason": "review 'Je suis pas français' → 'Je ne suis pas français' (m004)"
+      }
+    ],
+    "total_minutes": 30,
+    "question": "Do you feel ready to move on to new topics after this review?"
+  },
+  "raw_reply": "{\"activities\": [\n    {\n        \"minutes\": 10,\n        \"activity\": \"review phrases\",\n        \"topic_id\": null,\n        \"reason\": \"review 'Je ne suis pas d'accord' and 'Ça marche' (p008, p001)\"\n    },\n    {\n        \"minutes\": 5,\n        \"activity\": \"mistake check\",\n        \"topic_id\": \"A1-1.1\",\n        \"reason\": \"review 'Bonjour, comment ça va vous ?' → 'Bonjour, comment allez-vous ?' (m006)\"\n    },\n    {\n        \"minutes\": 5,\n        \"activity\": \"article check\",\n        \"topic_id\": \"A1-1.6\",\n        \"reason\": \"review 'Je suis un consultant' → 'Je suis consultant' (m005)\"\n    },\n    {\n        \"minutes\": 5,\n        \"activity\": \"negation practice\",\n        \"topic_id\": \"A1-1.5\",\n        \"reason\": \"review 'Je suis pas français' → 'Je ne suis pas français' (m004)\"\n    }\n],\n\"total_minutes\": 30,\n\"question\": \"Do you feel ready to move on to new topics after this review?\"}",
+  "usage": {
+    "calls": 3,
+    "prompt_tokens": 4097,
+    "completion_tokens": 306,
+    "cost_usd": 0.0004403
+  },
+  "checks": {
+    "notebook_unchanged": true,
+    "minutes_add_up": false,
+    "fits_time": true,
+    "topic_ids_exist": true,
+    "lookups_within_limit": true
+  },
+  "failures": []
+}

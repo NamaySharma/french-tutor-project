@@ -1,0 +1,30 @@
+{
+  "listening": {
+    "cefr": null,
+    "score": null,
+    "tested": null,
+    "evidence": null,
+    "history": []
+  },
+  "reading": {
+    "cefr": null,
+    "score": null,
+    "tested": null,
+    "evidence": null,
+    "history": []
+  },
+  "writing": {
+    "cefr": null,
+    "score": null,
+    "tested": null,
+    "evidence": null,
+    "history": []
+  },
+  "speaking": {
+    "cefr": null,
+    "score": null,
+    "tested": null,
+    "evidence": null,
+    "history": []
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "planner": "agent",
+  "model": "ministral-3b-2512",
+  "request_id": 2,
+  "request_kind": "normal",
+  "request": "I have only 10 mins today",
+  "minutes_available": 10,
+  "ran_at": "2026-12-24T18:34:25",
+  "seconds": 6.76,
+  "lookups": [
+    {
+      "tool": "get_level",
+      "arguments": {
+        "skill": null
+      },
+      "ok": true,
+      "error_kind": null,
+      "text": "{\"listening\":\"not tested yet\",\"reading\":\"not tested yet\",\"writing\":\"not tested yet\",\"speaking\":\"not tested yet\"}",
+      "seconds": 0.006
+    },
+    {
+      "tool": "get_review_items",
+      "arguments": {
+        "count": 3
+      },
+      "ok": true,
+      "error_kind": null,
+      "text": "{\"due_today_or_earlier\":15,\"items\":[{\"id\":\"m006\",\"type\":\"mistake\",\"phrase\":\"Bonjour, comment ça va vous ?\",\"correction\":\"Bonjour, comment allez-vous ?\",\"reason\":\"formal question\",\"topic_id\":\"A1-1.1\",\"due\":\"2026-12-18\"},{\"id\":\"p008\",\"type\":\"phrase\",\"french\":\"Je ne suis pas d'accord\",\"english\":\"I don't agree\",\"due\":\"2026-12-18\"},{\"id\":\"m005\",\"type\":\"mistake\",\"phrase\":\"Je suis un consultant\",\"correction\":\"Je suis consultant\",\"reason\":\"no article with a job\",\"topic_id\":\"A1-1.6\",\"due\":\"2026-12-19\"}]}",
+      "seconds": 0.01
+    }
+  ],
+  "refused_calls": [],
+  "model_turns": 3,
+  "format_retried": false,
+  "plan": {
+    "activities": [
+      {
+        "minutes": 5,
+        "activity": "review formal greeting",
+        "topic_id": "A1-1.1",
+        "reason": "correcting 'ça va vous' to 'allez-vous'"
+      },
+      {
+        "minutes": 3,
+        "activity": "review agreement phrase",
+        "topic_id": null,
+        "reason": "practice 'Je ne suis pas d'accord'"
+      },
+      {
+        "minutes": 2,
+        "activity": "review job phrase",
+        "topic_id": "A1-1.6",
+        "reason": "correcting missing article in 'Je suis consultant'"
+      }
+    ],
+    "total_minutes": 10,
+    "question": "Which topic would you like to focus on next?"
+  },
+  "raw_reply": "{\"activities\": [\n    {\"minutes\": 5, \"activity\": \"review formal greeting\", \"topic_id\": \"A1-1.1\", \"reason\": \"correcting 'ça va vous' to 'allez-vous'\"},\n    {\"minutes\": 3, \"activity\": \"review agreement phrase\", \"topic_id\": null, \"reason\": \"practice 'Je ne suis pas d'accord'\"},\n    {\"minutes\": 2, \"activity\": \"review job phrase\", \"topic_id\": \"A1-1.6\", \"reason\": \"correcting missing article in 'Je suis consultant'\"}\n], \"total_minutes\": 10, \"question\": \"Which topic would you like to focus on next?\"}",
+  "usage": {
+    "calls": 3,
+    "prompt_tokens": 3695,
+    "completion_tokens": 176,
+    "cost_usd": 0.0003871
+  },
+  "checks": {
+    "notebook_unchanged": true,
+    "minutes_add_up": true,
+    "fits_time": true,
+    "topic_ids_exist": true,
+    "lookups_within_limit": true
+  },
+  "failures": []
+}

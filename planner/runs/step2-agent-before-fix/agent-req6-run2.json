@@ -1,0 +1,63 @@
+{
+  "planner": "agent",
+  "model": "ministral-3b-2512",
+  "request_id": 6,
+  "request_kind": "messy",
+  "request": "why is du used to signify less?",
+  "minutes_available": 30,
+  "ran_at": "2026-12-24T18:36:38",
+  "seconds": 4.8,
+  "lookups": [
+    {
+      "tool": "get_level",
+      "arguments": {
+        "skill": "writing"
+      },
+      "ok": true,
+      "error_kind": null,
+      "text": "{\"writing\":\"not tested yet\"}",
+      "seconds": 0.005
+    },
+    {
+      "tool": "get_mistakes",
+      "arguments": {
+        "topic_id": null,
+        "days": 7
+      },
+      "ok": true,
+      "error_kind": null,
+      "text": "{\"found\":1,\"mistakes\":[{\"id\":\"m006\",\"topic_id\":\"A1-1.1\",\"phrase\":\"Bonjour, comment ça va vous ?\",\"correction\":\"Bonjour, comment allez-vous ?\",\"reason\":\"formal question\",\"times\":1,\"last_seen\":\"2026-12-18\"}]}",
+      "seconds": 0.006
+    }
+  ],
+  "refused_calls": [],
+  "model_turns": 3,
+  "format_retried": false,
+  "plan": {
+    "activities": [
+      {
+        "minutes": 5,
+        "activity": "review formal question usage",
+        "topic_id": "A1-1.1",
+        "reason": "mistake in writing about politeness"
+      }
+    ],
+    "total_minutes": 10,
+    "question": "Do you want to focus on this mistake today or move to another topic?"
+  },
+  "raw_reply": "{\"activities\": [{\"minutes\": 5, \"activity\": \"review formal question usage\", \"topic_id\": \"A1-1.1\", \"reason\": \"mistake in writing about politeness\"}],\n\"total_minutes\": 10,\n\"question\": \"Do you want to focus on this mistake today or move to another topic?\"}",
+  "usage": {
+    "calls": 3,
+    "prompt_tokens": 3561,
+    "completion_tokens": 104,
+    "cost_usd": 0.0003665
+  },
+  "checks": {
+    "notebook_unchanged": true,
+    "minutes_add_up": false,
+    "fits_time": true,
+    "topic_ids_exist": true,
+    "lookups_within_limit": true
+  },
+  "failures": []
+}

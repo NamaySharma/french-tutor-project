@@ -1,0 +1,58 @@
+{
+  "planner": "agent",
+  "model": "ministral-3b-2512",
+  "request_id": 7,
+  "request_kind": "messy",
+  "request": "I have class tomorrow on something I missed, but I don't remember what",
+  "minutes_available": 30,
+  "ran_at": "2026-12-24T18:38:13",
+  "seconds": 6.01,
+  "lookups": [
+    {
+      "tool": "get_session_history",
+      "arguments": {},
+      "ok": true,
+      "error_kind": null,
+      "text": "{\"sessions\":[]}",
+      "seconds": 0.008
+    },
+    {
+      "tool": "get_level",
+      "arguments": {},
+      "ok": true,
+      "error_kind": null,
+      "text": "{\"listening\":\"not tested yet\",\"reading\":\"not tested yet\",\"writing\":\"not tested yet\",\"speaking\":\"not tested yet\"}",
+      "seconds": 0.007
+    }
+  ],
+  "refused_calls": [],
+  "model_turns": 3,
+  "format_retried": false,
+  "plan": {
+    "activities": [
+      {
+        "minutes": 10,
+        "activity": "quick check-in",
+        "topic_id": null,
+        "reason": "confirm what was missed and adjust plan"
+      }
+    ],
+    "total_minutes": 10,
+    "question": "What was the topic or lesson you missed in class?"
+  },
+  "raw_reply": "{\"activities\": [{\"minutes\": 10, \"activity\": \"quick check-in\", \"topic_id\": null, \"reason\": \"confirm what was missed and adjust plan\"}],\n\"total_minutes\": 10,\n\"question\": \"What was the topic or lesson you missed in class?\"}",
+  "usage": {
+    "calls": 3,
+    "prompt_tokens": 3509,
+    "completion_tokens": 77,
+    "cost_usd": 0.0003586
+  },
+  "checks": {
+    "notebook_unchanged": true,
+    "minutes_add_up": true,
+    "fits_time": true,
+    "topic_ids_exist": true,
+    "lookups_within_limit": true
+  },
+  "failures": []
+}

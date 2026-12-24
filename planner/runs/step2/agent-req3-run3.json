@@ -1,0 +1,52 @@
+{
+  "planner": "agent",
+  "model": "ministral-3b-2512",
+  "request_id": 3,
+  "request_kind": "normal",
+  "request": "I missed the entirety of last week",
+  "minutes_available": 30,
+  "ran_at": "2026-12-24T18:43:21",
+  "seconds": 5.53,
+  "lookups": [
+    {
+      "tool": "get_session_history",
+      "arguments": {
+        "days": 7
+      },
+      "ok": true,
+      "error_kind": null,
+      "text": "{\"sessions\":[]}",
+      "seconds": 0.008
+    }
+  ],
+  "refused_calls": [],
+  "model_turns": 3,
+  "format_retried": false,
+  "plan": {
+    "activities": [
+      {
+        "minutes": 5,
+        "activity": "warm-up greetings",
+        "topic_id": null,
+        "reason": "reintroduce basic phrases and check comfort level"
+      }
+    ],
+    "total_minutes": 30,
+    "question": "What was your main goal for today?"
+  },
+  "raw_reply": "{\"activities\": [{\"minutes\": 5, \"activity\": \"warm-up greetings\", \"topic_id\": null, \"reason\": \"reintroduce basic phrases and check comfort level\"}],\n\"total_minutes\": 30,\n\"question\": \"What was your main goal for today?\"}",
+  "usage": {
+    "calls": 3,
+    "prompt_tokens": 2647,
+    "completion_tokens": 150,
+    "cost_usd": 0.0002797
+  },
+  "checks": {
+    "notebook_unchanged": true,
+    "minutes_add_up": false,
+    "fits_time": true,
+    "topic_ids_exist": true,
+    "lookups_within_limit": true
+  },
+  "failures": []
+}

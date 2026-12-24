@@ -1,0 +1,27 @@
+{
+  "planner": "agent",
+  "model": "mistral-small-4-0-26-03",
+  "request_id": 7,
+  "request_kind": "messy",
+  "request": "I have class tomorrow on something I missed, but I don't remember what",
+  "minutes_available": 30,
+  "ran_at": "2026-12-24T18:55:58",
+  "seconds": 3.72,
+  "lookups": [],
+  "refused_calls": [],
+  "model_turns": 0,
+  "format_retried": false,
+  "plan": null,
+  "raw_reply": "",
+  "usage": null,
+  "checks": {
+    "notebook_unchanged": true,
+    "lookups_within_limit": true
+  },
+  "failures": [
+    {
+      "kind": "run_error",
+      "text": "ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception)"
+    }
+  ]
+}

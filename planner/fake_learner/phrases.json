@@ -1,0 +1,83 @@
+[
+  {
+    "id": "p001",
+    "french": "Ça marche",
+    "english": "That works",
+    "topic_id": null,
+    "added": "2026-12-04",
+    "next_review": "2026-12-19",
+    "review_step": 1
+  },
+  {
+    "id": "p002",
+    "french": "Bonne journée",
+    "english": "Have a good day",
+    "topic_id": "A1-1.1",
+    "added": "2026-12-05",
+    "next_review": "2026-12-21",
+    "review_step": 1
+  },
+  {
+    "id": "p003",
+    "french": "Enchanté",
+    "english": "Nice to meet you",
+    "topic_id": "A1-1.1",
+    "added": "2026-12-06",
+    "next_review": "2026-12-20",
+    "review_step": 0
+  },
+  {
+    "id": "p004",
+    "french": "À bientôt",
+    "english": "See you soon",
+    "topic_id": "A1-1.1",
+    "added": "2026-12-07",
+    "next_review": "2026-12-22",
+    "review_step": 2
+  },
+  {
+    "id": "p005",
+    "french": "Ça s'écrit comment ?",
+    "english": "How is it spelled?",
+    "topic_id": "A1-1.3",
+    "added": "2026-12-08",
+    "next_review": "2026-12-23",
+    "review_step": 0
+  },
+  {
+    "id": "p006",
+    "french": "Je m'appelle…",
+    "english": "My name is…",
+    "topic_id": "A1-1.2",
+    "added": "2026-12-09",
+    "next_review": "2026-12-22",
+    "review_step": 1
+  },
+  {
+    "id": "p007",
+    "french": "Pas de problème",
+    "english": "No problem",
+    "topic_id": null,
+    "added": "2026-12-10",
+    "next_review": "2026-12-21",
+    "review_step": 0
+  },
+  {
+    "id": "p008",
+    "french": "Je ne suis pas d'accord",
+    "english": "I don't agree",
+    "topic_id": "A1-1.5",
+    "added": "2026-12-11",
+    "next_review": "2026-12-18",
+    "review_step": 0
+  },
+  {
+    "id": "p009",
+    "french": "Qu'est-ce que tu fais dans la vie ?",
+    "english": "What do you do for work?",
+    "topic_id": "A1-1.6",
+    "added": "2026-12-12",
+    "next_review": "2026-12-23",
+    "review_step": 0
+  }
+]

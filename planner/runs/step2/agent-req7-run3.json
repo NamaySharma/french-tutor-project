@@ -1,0 +1,52 @@
+{
+  "planner": "agent",
+  "model": "ministral-3b-2512",
+  "request_id": 7,
+  "request_kind": "messy",
+  "request": "I have class tomorrow on something I missed, but I don't remember what",
+  "minutes_available": 30,
+  "ran_at": "2026-12-24T18:43:47",
+  "seconds": 6.95,
+  "lookups": [
+    {
+      "tool": "get_session_history",
+      "arguments": {
+        "days": 1
+      },
+      "ok": true,
+      "error_kind": null,
+      "text": "{\"sessions\":[]}",
+      "seconds": 0.01
+    }
+  ],
+  "refused_calls": [],
+  "model_turns": 3,
+  "format_retried": false,
+  "plan": {
+    "activities": [
+      {
+        "minutes": 10,
+        "activity": "review past vocabulary",
+        "topic_id": null,
+        "reason": "Check if you remember key words from previous sessions before tomorrow's class"
+      }
+    ],
+    "total_minutes": 30,
+    "question": "What topic or subject did you miss in class tomorrow?"
+  },
+  "raw_reply": "{\"activities\": [{\"minutes\": 10, \"activity\": \"review past vocabulary\", \"topic_id\": null, \"reason\": \"Check if you remember key words from previous sessions before tomorrow's class\"}],\n\"total_minutes\": 30,\n\"question\": \"What topic or subject did you miss in class tomorrow?\"}",
+  "usage": {
+    "calls": 3,
+    "prompt_tokens": 2671,
+    "completion_tokens": 153,
+    "cost_usd": 0.0002824
+  },
+  "checks": {
+    "notebook_unchanged": true,
+    "minutes_add_up": false,
+    "fits_time": true,
+    "topic_ids_exist": true,
+    "lookups_within_limit": true
+  },
+  "failures": []
+}

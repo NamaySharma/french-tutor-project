@@ -1,0 +1,50 @@
+{
+  "planner": "agent",
+  "model": "ministral-3b-2512",
+  "request_id": 7,
+  "request_kind": "messy",
+  "request": "I have class tomorrow on something I missed, but I don't remember what",
+  "minutes_available": 30,
+  "ran_at": "2026-12-24T18:30:16",
+  "seconds": 4.86,
+  "lookups": [
+    {
+      "tool": "get_session_history",
+      "arguments": {},
+      "ok": true,
+      "error_kind": null,
+      "text": "{\"sessions\":[]}",
+      "seconds": 0.008
+    }
+  ],
+  "refused_calls": [],
+  "model_turns": 2,
+  "format_retried": false,
+  "plan": {
+    "activities": [
+      {
+        "minutes": 10,
+        "activity": "quick review of last session topics",
+        "topic_id": null,
+        "reason": "No prior sessions found; start with general review of missed topics from past sessions (if any) or introduce today’s focus based on your notes."
+      }
+    ],
+    "total_minutes": 10,
+    "question": "Could you share any notes or topics from past sessions that might be relevant to what you missed tomorrow?"
+  },
+  "raw_reply": "{\"activities\": [{\"minutes\": 10, \"activity\": \"quick review of last session topics\", \"topic_id\": null, \"reason\": \"No prior sessions found; start with general review of missed topics from past sessions (if any) or introduce today’s focus based on your notes.\"}],\n\"total_minutes\": 10,\n\"question\": \"Could you share any notes or topics from past sessions that might be relevant to what you missed tomorrow?\"}",
+  "usage": {
+    "calls": 2,
+    "prompt_tokens": 2311,
+    "completion_tokens": 105,
+    "cost_usd": 0.0002416
+  },
+  "checks": {
+    "notebook_unchanged": true,
+    "minutes_add_up": true,
+    "fits_time": true,
+    "topic_ids_exist": true,
+    "lookups_within_limit": true
+  },
+  "failures": []
+}

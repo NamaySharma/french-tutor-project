@@ -1,0 +1,68 @@
+{
+  "planner": "agent",
+  "model": "mistral-small-2603",
+  "request_id": 2,
+  "request_kind": "normal",
+  "request": "I have only 10 mins today",
+  "minutes_available": 10,
+  "ran_at": "2026-12-24T19:01:05",
+  "seconds": 6.56,
+  "lookups": [
+    {
+      "tool": "get_review_items",
+      "arguments": {
+        "count": 5
+      },
+      "ok": true,
+      "error_kind": null,
+      "text": "{\"due_today_or_earlier\":15,\"items\":[{\"id\":\"m006\",\"type\":\"mistake\",\"phrase\":\"Bonjour, comment ça va vous ?\",\"correction\":\"Bonjour, comment allez-vous ?\",\"reason\":\"formal question\",\"topic_id\":\"A1-1.1\",\"due\":\"2026-12-18\"},{\"id\":\"p008\",\"type\":\"phrase\",\"french\":\"Je ne suis pas d'accord\",\"english\":\"I don't agree\",\"due\":\"2026-12-18\"},{\"id\":\"m005\",\"type\":\"mistake\",\"phrase\":\"Je suis un consultant\",\"correction\":\"Je suis consultant\",\"reason\":\"no article with a job\",\"topic_id\":\"A1-1.6\",\"due\":\"2026-12-19\"},{\"id\":\"p001\",\"type\":\"phrase\",\"french\":\"Ça marche\",\"english\":\"That works\",\"due\":\"2026-12-19\"},{\"id\":\"m004\",\"type\":\"mistake\",\"phrase\":\"Je suis pas français\",\"correction\":\"Je ne suis pas français\",\"reason\":\"ne... pas around the verb\",\"topic_id\":\"A1-1.5\",\"due\":\"2026-12-20\"}]}",
+      "seconds": 0.01
+    },
+    {
+      "tool": "get_session_history",
+      "arguments": {
+        "days": 3
+      },
+      "ok": true,
+      "error_kind": null,
+      "text": "{\"sessions\":[]}",
+      "seconds": 0.007
+    }
+  ],
+  "refused_calls": [],
+  "model_turns": 3,
+  "format_retried": false,
+  "plan": {
+    "activities": [
+      {
+        "minutes": 5,
+        "activity": "review mistake",
+        "topic_id": "A1-1.1",
+        "reason": "due today, formal question mistake"
+      },
+      {
+        "minutes": 5,
+        "activity": "review phrase",
+        "topic_id": "A1-1.6",
+        "reason": "due today, no article with job"
+      }
+    ],
+    "total_minutes": 10,
+    "question": null
+  },
+  "raw_reply": "{\"activities\": [{\"minutes\": 5, \"activity\": \"review mistake\", \"topic_id\": \"A1-1.1\", \"reason\": \"due today, formal question mistake\"}, {\"minutes\": 5, \"activity\": \"review phrase\", \"topic_id\": \"A1-1.6\", \"reason\": \"due today, no article with job\"}], \"total_minutes\": 10, \"question\": null}",
+  "usage": {
+    "calls": 3,
+    "prompt_tokens": 3268,
+    "completion_tokens": 220,
+    "cost_usd": 0.0006222
+  },
+  "checks": {
+    "notebook_unchanged": true,
+    "minutes_add_up": true,
+    "fits_time": true,
+    "topic_ids_exist": true,
+    "lookups_within_limit": true
+  },
+  "failures": []
+}

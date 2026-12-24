@@ -1,0 +1,92 @@
+{
+  "planner": "agent",
+  "model": "ministral-3b-2512",
+  "request_id": 3,
+  "request_kind": "normal",
+  "request": "I missed the entirety of last week",
+  "minutes_available": 30,
+  "ran_at": "2026-12-24T18:36:02",
+  "seconds": 8.23,
+  "lookups": [
+    {
+      "tool": "get_session_history",
+      "arguments": {},
+      "ok": true,
+      "error_kind": null,
+      "text": "{\"sessions\":[]}",
+      "seconds": 0.008
+    },
+    {
+      "tool": "get_level",
+      "arguments": {},
+      "ok": true,
+      "error_kind": null,
+      "text": "{\"listening\":\"not tested yet\",\"reading\":\"not tested yet\",\"writing\":\"not tested yet\",\"speaking\":\"not tested yet\"}",
+      "seconds": 0.006
+    },
+    {
+      "tool": "get_review_items",
+      "arguments": {
+        "count": 5
+      },
+      "ok": true,
+      "error_kind": null,
+      "text": "{\"due_today_or_earlier\":15,\"items\":[{\"id\":\"m006\",\"type\":\"mistake\",\"phrase\":\"Bonjour, comment ça va vous ?\",\"correction\":\"Bonjour, comment allez-vous ?\",\"reason\":\"formal question\",\"topic_id\":\"A1-1.1\",\"due\":\"2026-12-18\"},{\"id\":\"p008\",\"type\":\"phrase\",\"french\":\"Je ne suis pas d'accord\",\"english\":\"I don't agree\",\"due\":\"2026-12-18\"},{\"id\":\"m005\",\"type\":\"mistake\",\"phrase\":\"Je suis un consultant\",\"correction\":\"Je suis consultant\",\"reason\":\"no article with a job\",\"topic_id\":\"A1-1.6\",\"due\":\"2026-12-19\"},{\"id\":\"p001\",\"type\":\"phrase\",\"french\":\"Ça marche\",\"english\":\"That works\",\"due\":\"2026-12-19\"},{\"id\":\"m004\",\"type\":\"mistake\",\"phrase\":\"Je suis pas français\",\"correction\":\"Je ne suis pas français\",\"reason\":\"ne... pas around the verb\",\"topic_id\":\"A1-1.5\",\"due\":\"2026-12-20\"}]}",
+      "seconds": 0.01
+    }
+  ],
+  "refused_calls": [],
+  "model_turns": 4,
+  "format_retried": false,
+  "plan": {
+    "activities": [
+      {
+        "minutes": 10,
+        "activity": "review phrases/mistakes",
+        "topic_id": null,
+        "reason": "Recap of common errors and phrases from the last few days"
+      },
+      {
+        "minutes": 10,
+        "activity": "greetings & introductions",
+        "topic_id": "A1-1.1",
+        "reason": "Focus on formal greetings and introductions"
+      },
+      {
+        "minutes": 10,
+        "activity": "job descriptions",
+        "topic_id": "A1-1.6",
+        "reason": "Practice describing your job without articles"
+      },
+      {
+        "minutes": 10,
+        "activity": "basic agreement",
+        "topic_id": null,
+        "reason": "Review agreement phrases like 'Je ne suis pas d'accord'"
+      },
+      {
+        "minutes": 5,
+        "activity": "quick check",
+        "topic_id": null,
+        "reason": "Confirm understanding of today's focus areas"
+      }
+    ],
+    "total_minutes": 45,
+    "question": "Do you feel ready to start with greetings and introductions, or should we start with a quick review of basic phrases first?"
+  },
+  "raw_reply": "{\"activities\": [\n    {\"minutes\": 10, \"activity\": \"review phrases/mistakes\", \"topic_id\": null, \"reason\": \"Recap of common errors and phrases from the last few days\"},\n    {\"minutes\": 10, \"activity\": \"greetings & introductions\", \"topic_id\": \"A1-1.1\", \"reason\": \"Focus on formal greetings and introductions\"},\n    {\"minutes\": 10, \"activity\": \"job descriptions\", \"topic_id\": \"A1-1.6\", \"reason\": \"Practice describing your job without articles\"},\n    {\"minutes\": 10, \"activity\": \"basic agreement\", \"topic_id\": null, \"reason\": \"Review agreement phrases like 'Je ne suis pas d'accord'\"},\n    {\"minutes\": 5, \"activity\": \"quick check\", \"topic_id\": null, \"reason\": \"Confirm understanding of today's focus areas\"}\n],\n\"total_minutes\": 45,\n\"question\": \"Do you feel ready to start with greetings and introductions, or should we start with a quick review of basic phrases first?\"}",
+  "usage": {
+    "calls": 4,
+    "prompt_tokens": 4967,
+    "completion_tokens": 266,
+    "cost_usd": 0.0005233
+  },
+  "checks": {
+    "notebook_unchanged": true,
+    "minutes_add_up": true,
+    "fits_time": false,
+    "topic_ids_exist": true,
+    "lookups_within_limit": true
+  },
+  "failures": []
+}
