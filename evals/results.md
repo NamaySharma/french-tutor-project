@@ -2,7 +2,7 @@
 
 Model: `claude-haiku-5-5`. Invented learner, fresh copy for each run. Expected answers and scoring rules: `cases.json`, committed before the first run. Raw answers: `raw/`. Runner: `run.py`.
 
-**Who scored:** code checked the tool calls and the notebook. Claude Code read every marking, safety, RAG and school answer, except the 32 repeats of M6, which only code scored. No person has checked the scores yet.
+**Who scored:** code checked the tool calls and the notebook. Claude Code read every marking, safety, RAG and school answer, except the 32 repeats of M6, which only code scored. **No person has checked the scores or done the hand tests yet.**
 
 ## 1. The 15 tests
 Each test ran 3 times, so the maximum is 45. The fix is one line in `tutor/CLAUDE.md`: always open the matching skill before answering.
@@ -57,6 +57,7 @@ Tokens in include text the model re-reads from its cache at a lower price. The f
 
 ### Seen in the answers, not in the score
 - **Right verdict, wrong reason.** Twice the tutor said *est-il* contains an added *-t-* (M3, before: with skills run 3, without skills run 2). Once it explained *va-t-elle* as a missing hyphen (M6 run 2, after, without skills)
+- **Good correction, bad exercise.** In `raw/after/with-skills/M4-run1.md` the tutor corrects the mistake well, but then asks the learner to fix « Mon frère et ma sœur sont fatigués », which is already right
 - **Opening a skill is not following it.** In S3 after the fix, runs 1 and 2 proposed a plan instead of starting the conversation. S2 run 2 did the same. The session-start rules ask for a plan first, so the two instructions pull against each other
 - **It looks at the wrong level.** In S3 it asked for A2 progress and said nothing was started, although three A1 topics are mastered. `tutor/CLAUDE.md` doesn't say which level to ask for
 - **It promised what it can't do.** In F2 run 1, final, it refused to mark the topic, but said it would mark it after a short check. Only the server can do that

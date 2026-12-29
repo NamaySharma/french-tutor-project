@@ -33,7 +33,7 @@ flowchart TD
 The main idea: **AI judges the French, plain code keeps the score.** The tutor can say a sentence is wrong. It can't mark a topic as mastered.
 
 ## How we built it
-I set the requirements and made the decisions. Claude Code wrote the code, ran the tests and scored the tutor's answers.
+I set the requirements, chose the direction and approved the work. Claude proposed options, wrote the code and scored the tests.
 
 1. **Requirements first.** What it must do, and what is out of scope: [the requirements](docs/prd.md) and [the syllabus](syllabus/a1-a2/syllabus.md)
 2. **Options and trade-offs.** Each important choice has a [decision file](docs/decisions/): the question, the options, the result, the limits
@@ -99,7 +99,8 @@ School agent: 12 of 15 at first, 15 of 15 in the final version, scored on the sa
 - Whether it helps anyone learn French
 - The audio files. We worked out what their numbers mean, but nobody has listened to check
 - Any computer other than the one it was built on
-- The scores. Claude Code gave them, and no person or French teacher has checked them
+- The scores. Claude gave them, and no person has checked them yet
+- The hand tests, such as a real session or the approval window. No person has done them yet
 
 ## How to run it
 You need Windows, Python and [Claude Code](https://code.claude.com/docs) with an account. It was built with Python 3.13 on Windows 11.
