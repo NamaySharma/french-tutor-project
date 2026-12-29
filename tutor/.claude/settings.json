@@ -1,8 +1,33 @@
 {
   "model": "claude-haiku-5-5",
-  "claudeMdExcludes": ["**/french-tutor-project/CLAUDE.md"],
+  "claudeMdExcludes": [
+    "**/french-tutor-project/CLAUDE.md"
+  ],
+  "disableBundledSkills": true,
+  "disableClaudeAiConnectors": true,
+  "skillOverrides": {
+    "anthropic-skills:android-widget-builder": "off",
+    "anthropic-skills:built-in-browser": "off",
+    "anthropic-skills:chrome-browser": "off",
+    "anthropic-skills:computer-use": "off",
+    "anthropic-skills:deep-research": "off",
+    "anthropic-skills:docs": "off",
+    "anthropic-skills:docx": "off",
+    "anthropic-skills:google-workspace": "off",
+    "anthropic-skills:import-memory": "off",
+    "anthropic-skills:iphone-widget-builder": "off",
+    "anthropic-skills:morning": "off",
+    "anthropic-skills:pdf": "off",
+    "anthropic-skills:pptx": "off",
+    "anthropic-skills:skill-creator": "off",
+    "anthropic-skills:xlsx": "off",
+    "doctor": "off",
+    "plugin-authoring": "off"
+  },
   "permissions": {
-    "additionalDirectories": ["../syllabus"],
+    "additionalDirectories": [
+      "../syllabus"
+    ],
     "allow": [
       "Read(./**)",
       "Read(../syllabus/**)",
@@ -19,6 +44,9 @@
       "Edit",
       "Write",
       "NotebookEdit",
+      "EnterWorktree",
+      "SavePlugin",
+      "RemoteTrigger",
       "Read(**/french-tutor-data/**)"
     ]
   }
