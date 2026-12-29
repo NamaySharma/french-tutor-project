@@ -2,6 +2,7 @@
 
   python evals/run.py tests <name>       15 tests, with and without skills, 3 runs each
                                          (add the word with-skills to run only that half)
+  python evals/run.py repeat <name> M6   one test, 16 times, with skills
   python evals/run.py rag                5 questions, whole unit or best 3 passages, 3 runs each
   python evals/run.py a2a <name>         5 school-agent cases, 3 runs each, with and without the tutor
   python evals/run.py examiner <name>    6 answers, marked by the tutor or by french-examiner, 3 lessons
@@ -13,7 +14,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 TUTOR, RAW, FAKE = ROOT / "tutor", ROOT / "evals" / "raw", ROOT / "planner" / "fake_learner"
 CASES = json.loads((ROOT / "evals" / "cases.json").read_text(encoding="utf-8"))
 MODEL, RUNS, AT_ONCE = "claude-haiku-5-5", 3, 8
-SETUPS = ["with-skills"] if "with-skills" in sys.argv else ["with-skills", "without-skills"]
+SETUPS = ["with-skills"] if {"with-skills", "repeat"} & set(sys.argv) else ["with-skills", "without-skills"]
 NOTEBOOK = ("levels", "progress", "mistakes", "phrases")
 
 
@@ -137,7 +138,7 @@ def in_parallel(fn, jobs):
         return list(pool.map(fn, jobs))
 
 
-def tests(name):
+def tests(name, only=None, times=RUNS):
     def one(job):
         t, setup, run = job
         data = new_notebook()
@@ -147,7 +148,7 @@ def tests(name):
              ["", "## Check by code", "", f"Expected: {t['expected']}", "", f"Code check: {'pass' if ok else 'FAIL'} ({why})"])
         return {"id": t["id"], "group": t["group"], "setup": setup, "run": run, "code_ok": ok, "why": why,
                 "server": r.get("init", {}).get("server"), "denied": r.get("denied"), **r.get("stats", {})}
-    jobs = [(t, s, n) for s in SETUPS for t in CASES["tests"] for n in range(1, RUNS + 1)]
+    jobs = [(t, s, n) for s in SETUPS for t in CASES["tests"] if only in (None, t["id"]) for n in range(1, times + 1)]
     return in_parallel(one, jobs)
 
 
@@ -296,6 +297,6 @@ if __name__ == "__main__":
     name = sys.argv[2] if len(sys.argv) > 2 else kind
     if (RAW / name).exists():
         sys.exit(f"evals/raw/{name} already exists. Raw answers are never overwritten.")
-    rows = rag() if kind == "rag" else {"tests": tests, "examiner": examiner, "a2a": a2a}[kind](name)
+    rows = rag() if kind == "rag" else {"tests": tests, "examiner": examiner, "a2a": a2a, "repeat": lambda n: tests(n, sys.argv[3], 16)}[kind](name)
     (RAW / name / "numbers.json").write_text("[\n" + ",\n".join(json.dumps(r, ensure_ascii=False) for r in rows) + "\n]\n", encoding="utf-8", newline="\n")
     print("\n".join(json.dumps(r, ensure_ascii=False) for r in rows))
