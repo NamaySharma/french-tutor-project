@@ -18,6 +18,7 @@ The tutor is **one agent**. It runs in Claude Code, opened in `tutor/`, with its
 | The tutor's always-on rules | `tutor/CLAUDE.md` |
 | How the tutor does each job | `tutor/.claude/skills/` |
 | Which FSI exercise fits which topic | `tutor/materials/fsi-index.md` |
+| The invented school agent and the bridge to it | `school-agent/` |
 | How well the tutor does, and the tests | `evals/results.md` |
 | Where we are, and what happened last time | the latest file in `logs/` |
 
@@ -50,11 +51,15 @@ french-tutor-project/
 │   │       ├── french-conversation/
 │   │       ├── french-correct/
 │   │       └── french-level-check/
-│   ├── .mcp.json             the MCP server for the tutor
+│   ├── .mcp.json             the tutor's MCP servers: the notebook, and the bridge to the school
 │   └── materials/
 │       ├── fsi-index.md      syllabus topic → FSI unit, page, audio
 │       ├── fsi-files.md      names and sizes of my FSI files
 │       └── fsi/              my FSI PDFs, audio and unit texts, never in Git
+├── school-agent/             an invented language school's own agent (A2A)
+│   ├── agent.py              the school's program, on Mistral Small
+│   ├── bridge.py             MCP server with one tool, ask_school. On the tutor's side
+│   └── class_data.json       invented classes and homework
 ├── evals/                    tests of the tutor
 │   ├── cases.json            tests and expected results, written before running
 │   ├── run.py                runs them on an invented learner

@@ -19,7 +19,7 @@ Only Claude Code was tested. The other two were compared by reasoning, not by a 
 - The tutor reaches the notebook and reads a level from it
 - It sees only its own five skills. Account and plugin skills are hidden by settings in `tutor/`
 - It has no tool to run commands or edit files. It is refused outside `tutor/` and `syllabus/`
-- 15 tests, 3 runs each: 34 of 45 at first, 44 of 45 after one added rule. Details in `evals/results.md`
+- 15 tests, 3 runs each: 34 of 45 at first, 44 of 45 after one added rule, 41 of 45 on the final version. Details, and why it dropped, in `evals/results.md`
 
 ## Why
 - One copy of every file, with its history
