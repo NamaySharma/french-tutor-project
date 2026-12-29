@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "french-tutor": {
+      "command": "../mcp-server/.venv/Scripts/python.exe",
+      "args": ["-m", "tutor_server"],
+      "env": {
+        "FRENCH_TUTOR_DATA": "${FRENCH_TUTOR_TEST_DATA}",
+        "PYTHONPATH": "../mcp-server/src",
+        "PYTHONIOENCODING": "utf-8"
+      }
+    }
+  }
+}

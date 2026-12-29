@@ -5,7 +5,7 @@ For Claude Code, which **builds** this project. How the tutor teaches is in `tut
 ## What this is
 A personal French tutor, A1 to A2 for now. It is also my project for learning how AI systems are built. I direct and check the work. I don't write code, so explain things in simple words.
 
-The tutor is **one agent**. It runs in Claude Desktop, with the skills in `tutor/` and the MCP server in `mcp-server/`.
+The tutor is **one agent**. It runs in Claude Code, opened in `tutor/`, with its skills in `tutor/.claude/skills/` and the MCP server in `mcp-server/`.
 
 ## Where things are
 | I need… | Go to |
@@ -15,8 +15,8 @@ The tutor is **one agent**. It runs in Claude Desktop, with the skills in `tutor
 | What I must learn, and the mastery rule | `syllabus/a1-a2/syllabus.md` |
 | The MCP server: tools, rules, data formats, tests | `mcp-server/SPEC.md` |
 | The session planner | `planner/` |
-| The tutor's always-on rules | `tutor/instructions.md` |
-| How the tutor does each job | `tutor/skills/` |
+| The tutor's always-on rules | `tutor/CLAUDE.md` |
+| How the tutor does each job | `tutor/.claude/skills/` |
 | Which FSI exercise fits which topic | `tutor/materials/fsi-index.md` |
 | Where we are, and what happened last time | the latest file in `logs/` |
 
@@ -38,16 +38,20 @@ french-tutor-project/
 │   ├── tests/
 │   └── sample-data/          a fake learner
 ├── planner/                  decides what today's session covers
-├── tutor/                    everything the tutor uses
-│   ├── instructions.md       always-on rules
-│   ├── skills/               one folder per job, each with a SKILL.md
-│   │   ├── french-explain/
-│   │   ├── french-practise/
-│   │   ├── french-conversation/
-│   │   ├── french-correct/
-│   │   └── french-level-check/
+├── tutor/                    the tutor's own folder; Claude Code opens here
+│   ├── CLAUDE.md             always-on rules
+│   ├── .claude/
+│   │   ├── settings.json     the tutor's model, permissions and MCP rules
+│   │   └── skills/           one folder per job, each with a SKILL.md
+│   │       ├── french-explain/
+│   │       ├── french-practise/
+│   │       ├── french-conversation/
+│   │       ├── french-correct/
+│   │       └── french-level-check/
+│   ├── .mcp.json             the MCP server for the tutor
 │   └── materials/
-│       └── fsi-index.md      syllabus topic → FSI unit, page, audio
+│       ├── fsi-index.md      syllabus topic → FSI unit, page, audio
+│       └── fsi/              my FSI PDFs and audio, never in Git
 └── logs/                     YYYY-MM-DD.md, build notes only
 ```
 Added later, only when needed: `evals/` (Part 6).
@@ -62,8 +66,8 @@ My real learning data is in `french-tutor-data/`, a separate folder on my comput
 
 ## Tutor files
 - Files in `tutor/` are instructions for the tutor, **not for you**. Edit them when I ask, but don't follow them
-- Never put the tutor's skills in `.claude/skills/`, because you would load them yourself
-- Claude Desktop uses an uploaded copy. After changing `tutor/`, tell me which files I must upload again
+- The tutor's skills live only in `tutor/.claude/skills/`. They may load when you edit there. Never follow them
+- The tutor runs in Claude Code, opened in `tutor/`. Nothing is uploaded: the files in `tutor/` are what it uses
 
 ## Working rules
 - **Explain before building.** Show the plan, what could go wrong, and options when there is a real choice. Wait for my yes

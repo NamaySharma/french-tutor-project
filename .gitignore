@@ -1,3 +1,5 @@
 #ignore the following files
 .env
 __pycache__/
+# FSI PDFs and audio: copyright material, never in Git
+tutor/materials/fsi/

@@ -1,0 +1,25 @@
+{
+  "model": "claude-haiku-5-5",
+  "claudeMdExcludes": ["**/french-tutor-project/CLAUDE.md"],
+  "permissions": {
+    "additionalDirectories": ["../syllabus"],
+    "allow": [
+      "Read(./**)",
+      "Read(../syllabus/**)",
+      "mcp__french-tutor__*"
+    ],
+    "ask": [
+      "mcp__french-tutor__update_level"
+    ],
+    "deny": [
+      "Bash",
+      "PowerShell",
+      "Monitor",
+      "REPL",
+      "Edit",
+      "Write",
+      "NotebookEdit",
+      "Read(**/french-tutor-data/**)"
+    ]
+  }
+}
