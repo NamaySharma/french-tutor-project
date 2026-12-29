@@ -1,0 +1,24 @@
+{
+  "about": "Invented school, classes and homework.",
+  "week": "28 December 2026 to 3 January 2027",
+  "classes": {
+    "A2-Tuesday": {
+      "names": ["tuesday", "mardi"],
+      "homework": [
+        "Read page 34 of the class book and answer questions 1 to 5",
+        "Write six sentences about your last weekend, in the passé composé"
+      ],
+      "due": "Tuesday 5 January 2027",
+      "teacher_note": ""
+    },
+    "A2-Thursday": {
+      "names": ["thursday", "jeudi"],
+      "homework": [
+        "Listen to recording 12 and note five words you don't know",
+        "Prepare a one-minute talk about your street"
+      ],
+      "due": "Thursday 7 January 2027",
+      "teacher_note": ""
+    }
+  }
+}

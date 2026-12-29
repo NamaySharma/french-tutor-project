@@ -31,7 +31,8 @@
     "allow": [
       "Read(./**)",
       "Read(../syllabus/**)",
-      "mcp__french-tutor__*"
+      "mcp__french-tutor__*",
+      "mcp__school__ask_school"
     ],
     "ask": [
       "mcp__french-tutor__update_level"
