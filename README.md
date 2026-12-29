@@ -125,7 +125,7 @@ You need Windows, Python and [Claude Code](https://code.claude.com/docs) with an
 
 **The course files are not included.** The tutor works without them, but has no book to teach from. They are from the *FSI French Basic Course (Revised)*. Put the PDFs and audio in `tutor/materials/fsi/`, and the text of Unit 1 in `tutor/materials/fsi/unit-01.md`. The expected files are in [this list](tutor/materials/fsi-files.md). Git ignores that folder.
 
-**The school agent is optional.** It needs a Mistral API key in a file named `.env` in the main folder, as `MISTRAL_API_KEY=...`. From the main folder:
+**The school agent is optional.** Without it, Claude Code shows `school` as failed, and the rest works. It needs a Mistral API key in a file named `.env` in the main folder, as `MISTRAL_API_KEY=...`. From the main folder:
 ```
 cd school-agent
 python -m venv .venv
