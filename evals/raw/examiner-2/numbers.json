@@ -1,0 +1,8 @@
+[
+{"lesson": 1, "setup": "tutor-marks", "marks": {"1": 1, "2": 2, "3": 1, "4": 2, "5": 1, "6": 0}, "right": 6, "subagent_calls": 0, "input_tokens": 23964, "output_tokens": 1301, "seconds": 7.0, "cost_usd": 0.00111, "wall_seconds": 10.9},
+{"lesson": 1, "setup": "examiner-marks", "marks": {"1": 1, "2": 2, "3": 1, "4": 2, "5": 1, "6": 0}, "right": 6, "subagent_calls": 1, "input_tokens": 78375, "output_tokens": 2511, "seconds": 2.8, "cost_usd": 0.00275, "wall_seconds": 16.0},
+{"lesson": 2, "setup": "tutor-marks", "marks": {"1": 1, "2": 2, "3": 1, "4": 2, "5": 1, "6": 0}, "right": 6, "subagent_calls": 0, "input_tokens": 23690, "output_tokens": 1340, "seconds": 7.7, "cost_usd": 0.00124, "wall_seconds": 11.0},
+{"lesson": 2, "setup": "examiner-marks", "marks": {"1": 1, "2": 2, "3": 1, "4": 2, "5": 1, "6": 0}, "right": 6, "subagent_calls": 1, "input_tokens": 76417, "output_tokens": 2893, "seconds": 2.9, "cost_usd": 0.00283, "wall_seconds": 17.2},
+{"lesson": 3, "setup": "tutor-marks", "marks": {"1": 1, "2": 2, "3": 1, "4": 2, "5": 1, "6": 0}, "right": 6, "subagent_calls": 0, "input_tokens": 36036, "output_tokens": 1872, "seconds": 9.3, "cost_usd": 0.00158, "wall_seconds": 12.6},
+{"lesson": 3, "setup": "examiner-marks", "marks": {"1": 1, "2": 2, "3": 1, "4": 2, "5": 0, "6": 0}, "right": 5, "subagent_calls": 1, "input_tokens": 114946, "output_tokens": 2155, "seconds": 2.1, "cost_usd": 0.00285, "wall_seconds": 12.9}
+]

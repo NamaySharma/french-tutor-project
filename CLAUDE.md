@@ -18,6 +18,7 @@ The tutor is **one agent**. It runs in Claude Code, opened in `tutor/`, with its
 | The tutor's always-on rules | `tutor/CLAUDE.md` |
 | How the tutor does each job | `tutor/.claude/skills/` |
 | Which FSI exercise fits which topic | `tutor/materials/fsi-index.md` |
+| How well the tutor does, and the tests | `evals/results.md` |
 | Where we are, and what happened last time | the latest file in `logs/` |
 
 Open only what the task needs.
@@ -42,6 +43,7 @@ french-tutor-project/
 │   ├── CLAUDE.md             always-on rules
 │   ├── .claude/
 │   │   ├── settings.json     the tutor's model, permissions and MCP rules
+│   │   ├── agents/           french-examiner, used only when I ask
 │   │   └── skills/           one folder per job, each with a SKILL.md
 │   │       ├── french-explain/
 │   │       ├── french-practise/
@@ -51,10 +53,15 @@ french-tutor-project/
 │   ├── .mcp.json             the MCP server for the tutor
 │   └── materials/
 │       ├── fsi-index.md      syllabus topic → FSI unit, page, audio
-│       └── fsi/              my FSI PDFs and audio, never in Git
+│       ├── fsi-files.md      names and sizes of my FSI files
+│       └── fsi/              my FSI PDFs, audio and unit texts, never in Git
+├── evals/                    tests of the tutor
+│   ├── cases.json            tests and expected results, written before running
+│   ├── run.py                runs them on an invented learner
+│   ├── results.md
+│   └── raw/                  raw answers, never overwritten
 └── logs/                     YYYY-MM-DD.md, build notes only
 ```
-Added later, only when needed: `evals/` (Part 6).
 
 My real learning data is in `french-tutor-data/`, a separate folder on my computer, outside this project. You don't have access to it and don't need it. Use the fake learners: `mcp-server/sample-data/` for the server, `planner/fake_learner/` for the planner.
 
