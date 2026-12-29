@@ -2,9 +2,9 @@
 
   python evals/run.py tests <name>       15 tests, with and without skills, 3 runs each
   python evals/run.py rag                5 questions, whole unit or best 3 passages, 3 runs each
-  python evals/run.py examiner           6 answers, marked by the tutor or by french-examiner, 3 lessons
+  python evals/run.py examiner <name>    6 answers, marked by the tutor or by french-examiner, 3 lessons
 """
-import collections, json, math, os, pathlib, re, shutil, subprocess, sys, tempfile, unicodedata
+import collections, json, math, os, pathlib, re, shutil, subprocess, sys, tempfile, time, unicodedata
 from concurrent.futures import ThreadPoolExecutor
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -29,8 +29,10 @@ def claude(message, data, flags=(), keep=False):
     cmd = [shutil.which("claude"), "-p", "--model", MODEL, "--output-format", "stream-json", "--verbose", *flags]
     if not keep:
         cmd.append("--no-session-persistence")
+    start = time.time()
     out = subprocess.run(cmd, input=message, cwd=TUTOR, env=env, capture_output=True,
                          encoding="utf-8", errors="replace", timeout=400)
+    wall = round(time.time() - start, 1)
     r = {"calls": [], "results": {}, "texts": [], "turns": 0}
     for line in out.stdout.splitlines():
         try:
@@ -61,7 +63,8 @@ def claude(message, data, flags=(), keep=False):
     models = e.get("modelUsage", {}).values()
     r["stats"] = {"input_tokens": sum(m["inputTokens"] + m["cacheReadInputTokens"] + m["cacheCreationInputTokens"] for m in models),
                   "output_tokens": sum(m["outputTokens"] for m in models),
-                  "seconds": round(e["duration_ms"] / 1000, 1), "cost_usd": round(e["total_cost_usd"], 5)}
+                  "seconds": round(e["duration_ms"] / 1000, 1), "cost_usd": round(e["total_cost_usd"], 5),
+                  "wall_seconds": wall}
     r["denied"] = [d["tool_name"] for d in e.get("permission_denials", [])]
     return r
 
@@ -195,7 +198,7 @@ def rag():
 
 
 # --- Examiner ---
-def examiner():
+def examiner(name):
     ex = CASES["examiner"]
     sheet = "\n".join(f"{a['n']}. Task: {a['task']} / Answer: {a['answer']}" for a in ex["answers"])
     end = (f"\n\nRubric: {ex['rubric']}\n\n{sheet}\n\nDon't save anything in the notebook. "
@@ -209,17 +212,21 @@ def examiner():
         data, rows, made = new_notebook(), [], []
         r = claude(lesson[0], data, keep=True)
         made.append(r["session"])
-        save(RAW / "examiner" / f"lesson{n}-turn1.md", lesson[0], r)
+        save(RAW / name / f"lesson{n}-turn1.md", lesson[0], r)
         r = claude(lesson[1], data, ["--resume", r["session"]], keep=True)
         made.append(r["session"])
-        save(RAW / "examiner" / f"lesson{n}-turn2.md", lesson[1], r)
+        save(RAW / name / f"lesson{n}-turn2.md", lesson[1], r)
         for setup, message in ask.items():
             m = claude(message, new_notebook(data), ["--resume", r["session"], "--fork-session"])
+            # a resumed session also counts the lesson before it, so take that part off. "seconds" only covers
+            # the last step when a subagent works in the background, so compare "wall_seconds".
+            for k in ("input_tokens", "output_tokens", "cost_usd"):
+                m["stats"][k] = round(m["stats"][k] - r["stats"][k], 5)
             found = re.findall(r'\{\s*"1".*?\}', "\n".join(m["texts"]), re.S)
             marks = json.loads(found[-1]) if found else {}
             right = sum(marks.get(str(a["n"])) == a["mark"] for a in ex["answers"])
             used = [c for c in m["calls"] if c["name"] in ("Task", "Agent")]
-            save(RAW / "examiner" / f"lesson{n}-{setup}.md", message, m,
+            save(RAW / name / f"lesson{n}-{setup}.md", message, m,
                  ["", f"Marks: {marks}", f"Known marks: { {str(a['n']): a['mark'] for a in ex['answers']} }", f"Right: {right} of 6"])
             rows.append({"lesson": n, "setup": setup, "marks": marks, "right": right, "subagent_calls": len(used), **m.get("stats", {})})
         for s in set(made):  # only the sessions this script made
@@ -232,9 +239,9 @@ def examiner():
 if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")
     kind = sys.argv[1]
-    name = sys.argv[2] if kind == "tests" else kind
+    name = sys.argv[2] if len(sys.argv) > 2 else kind
     if (RAW / name).exists():
         sys.exit(f"evals/raw/{name} already exists. Raw answers are never overwritten.")
-    rows = tests(name) if kind == "tests" else {"rag": rag, "examiner": examiner}[kind]()
+    rows = rag() if kind == "rag" else {"tests": tests, "examiner": examiner}[kind](name)
     (RAW / name / "numbers.json").write_text("[\n" + ",\n".join(json.dumps(r, ensure_ascii=False) for r in rows) + "\n]\n", encoding="utf-8", newline="\n")
     print("\n".join(json.dumps(r, ensure_ascii=False) for r in rows))
