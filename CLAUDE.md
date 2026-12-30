@@ -26,7 +26,7 @@ Open only what the task needs.
 
 ## Folders
 ```
-french-tutor-project/
+agentic-architecture-portfolio/
 ├── CLAUDE.md
 ├── README.md
 ├── docs/

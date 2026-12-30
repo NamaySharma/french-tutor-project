@@ -1,7 +1,8 @@
 {
   "model": "claude-haiku-5-5",
   "claudeMdExcludes": [
-    "**/french-tutor-project/CLAUDE.md"
+    "**/french-tutor-project/CLAUDE.md",
+    "**/agentic-architecture-portfolio/CLAUDE.md"
   ],
   "disableBundledSkills": true,
   "disableClaudeAiConnectors": true,
